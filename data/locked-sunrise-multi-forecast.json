@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "session": "sunrise",
-  "lockedAt": "2026-12-05T15:45:10.642Z",
+  "lockedAt": "2026-12-06T15:45:10.208Z",
   "stationCount": 7,
   "failures": [],
   "stations": [
@@ -11,167 +11,25 @@
       "lat": 24.151718912445833,
       "lng": 120.58055599700907,
       "category": "sunrise",
-      "isSimulated": false,
+      "isSimulated": true,
       "skyfire": {
-        "score": 36,
+        "score": 92,
         "rating": {
-          "level": "FAINT",
-          "badge": "平淡暮光",
-          "icon": "🌤️",
-          "color": "#7B88A8",
-          "secondaryColor": "#A0AEC0",
-          "summary": "雲量偏少或光線受阻，主要為漸層藍調或柔和微光。",
-          "bgGradient": "linear-gradient(135deg, rgba(123,136,168,0.2) 0%, rgba(160,174,192,0.1) 100%)"
+          "level": "EPIC",
+          "badge": "史詩級爆發",
+          "icon": "🌟",
+          "color": "#FF3366",
+          "secondaryColor": "#FF9900",
+          "summary": "漫天紅霞・全城燃燒！極高機率出現遮天蔽日的史詩級火燒雲。",
+          "bgGradient": "linear-gradient(135deg, rgba(255,51,102,0.35) 0%, rgba(255,153,0,0.25) 100%)"
         },
         "metrics": {
-          "cloudQualityScore": 10,
+          "cloudQualityScore": 45,
           "lowCloudPenalty": 0,
-          "horizonScore": 9,
-          "visibilityScore": 7,
-          "horizonClearance": 31,
-          "visKm": 9.7
-        },
-        "diagnostics": [
-          {
-            "label": "高空卷雲 (6,000m+)",
-            "status": "low",
-            "desc": "高雲量僅 13%，上方缺少大面積紅色漫射反光板。"
-          },
-          {
-            "label": "中空雲層 (2,000-6,000m)",
-            "status": "low",
-            "desc": "中雲量稀疏 (1%)，雲彩層次感較為單純。"
-          },
-          {
-            "label": "遠方東方地平線透光窗",
-            "status": "fair",
-            "desc": "低雲量約 2%，地平線具有部分透光縫隙，呈現局部霞光。"
-          },
-          {
-            "label": "大氣能見度與通透度",
-            "status": "bad",
-            "desc": "能見度受限（9.7 公里），霧霾或水氣可能使天色偏灰白。"
-          }
-        ],
-        "photoTips": {
-          "bestTime": "日出前 35-20 分鐘之藍調時段",
-          "whiteBalance": "色溫設為 3800K - 4500K 拍出城市冷冽深藍氛圍",
-          "filter": "長曝減光鏡 (ND64/ND1000) 霧化雲流或車軌",
-          "exposure": "建議使用腳架進行 10-30 秒慢速長曝",
-          "lens": "廣角至中望遠，適合捕捉地景夜景、橋樑車軌與山巒雲海",
-          "mobileTip": "切換至手機「夜景模式 (Night Mode)」，藉由多幀降噪紀錄城市藍調夜景。"
-        }
-      },
-      "weather": {
-        "time": "2026-12-05T22:00:00.000Z",
-        "timeStr": "2026-12-06T06:00",
-        "cloudHigh": 13,
-        "cloudMid": 1,
-        "cloudLow": 2,
-        "cloudTotal": 15,
-        "visibility": 9700,
-        "humidity": 79,
-        "precipProb": 0,
-        "temp": 19.4,
-        "weatherCode": 0
-      }
-    },
-    {
-      "id": "alishan-shengli",
-      "name": "嘉義・阿里山生力農場",
-      "lat": 23.432136451292212,
-      "lng": 120.66435735771614,
-      "category": "sunrise",
-      "isSimulated": false,
-      "skyfire": {
-        "score": 71,
-        "rating": {
-          "level": "GREAT",
-          "badge": "壯麗火燒雲",
-          "icon": "🔥",
-          "color": "#FF6B00",
-          "secondaryColor": "#FFB800",
-          "summary": "雲層立體・霞光萬道！高中雲層層次豐富，強烈建議攜帶相機出景。",
-          "bgGradient": "linear-gradient(135deg, rgba(255,107,0,0.3) 0%, rgba(255,184,0,0.2) 100%)"
-        },
-        "metrics": {
-          "cloudQualityScore": 31,
-          "lowCloudPenalty": 0,
-          "horizonScore": 15,
+          "horizonScore": 22,
           "visibilityScore": 15,
-          "horizonClearance": 49,
-          "visKm": 53.4
-        },
-        "diagnostics": [
-          {
-            "label": "高空卷雲天幕 (6,000m+)",
-            "status": "optimal",
-            "desc": "高雲量達 65%，呈現完美的天然反射天幕，極利於接收低仰角紅光。"
-          },
-          {
-            "label": "中空雲層 (2,000-6,000m)",
-            "status": "fair",
-            "desc": "中雲量厚實 (94%)，層次豐富但需留意下方陰影。"
-          },
-          {
-            "label": "遠方東方地平線透光窗",
-            "status": "fair",
-            "desc": "低雲量約 0%，地平線具有部分透光縫隙，呈現局部霞光。"
-          },
-          {
-            "label": "大氣能見度與通透度",
-            "status": "optimal",
-            "desc": "能見度優異（53.42 公里），大氣清澈通透，晚霞色彩飽和純淨。"
-          }
-        ],
-        "photoTips": {
-          "bestTime": "日出前 30 分 至 日出前 10 分 (朝霞巔峰)",
-          "whiteBalance": "色溫手動設為 5600K - 6500K 或「陰影/陰天模式」(強調濃郁暖金色調)",
-          "filter": "建議搭配 0.9 (3-Stop) 軟式漸變減光鏡 (Soft GND) 平衡天空與地景光比",
-          "exposure": "建議曝光補償 -0.7 EV 至 -1.0 EV，避免天空高光橘紅區域溢出過曝",
-          "lens": "超廣角 (16-24mm) 捕捉全天漫天火燒，中焦段 (50-85mm) 特寫局部高積雲波紋",
-          "mobileTip": "手機拍攝請長按對焦在亮部雲彩並「向下拉低曝光小太陽」以獲得最濃郁飽和色彩。"
-        }
-      },
-      "weather": {
-        "time": "2026-12-05T22:00:00.000Z",
-        "timeStr": "2026-12-06T06:00",
-        "cloudHigh": 65,
-        "cloudMid": 94,
-        "cloudLow": 0,
-        "cloudTotal": 98,
-        "visibility": 53420,
-        "humidity": 58,
-        "precipProb": 2,
-        "temp": 13.8,
-        "weatherCode": 3
-      }
-    },
-    {
-      "id": "alishan-xiaoluji",
-      "name": "嘉義・阿里山小笠原山觀景台",
-      "lat": 23.50633556703892,
-      "lng": 120.82379800316035,
-      "category": "both",
-      "isSimulated": false,
-      "skyfire": {
-        "score": 77,
-        "rating": {
-          "level": "GREAT",
-          "badge": "壯麗火燒雲",
-          "icon": "🔥",
-          "color": "#FF6B00",
-          "secondaryColor": "#FFB800",
-          "summary": "雲層立體・霞光萬道！高中雲層層次豐富，強烈建議攜帶相機出景。",
-          "bgGradient": "linear-gradient(135deg, rgba(255,107,0,0.3) 0%, rgba(255,184,0,0.2) 100%)"
-        },
-        "metrics": {
-          "cloudQualityScore": 37,
-          "lowCloudPenalty": 0,
-          "horizonScore": 15,
-          "visibilityScore": 15,
-          "horizonClearance": 51,
-          "visKm": 76.6
+          "horizonClearance": 73,
+          "visKm": 28
         },
         "diagnostics": [
           {
@@ -180,19 +38,19 @@
             "desc": "高雲量達 50%，呈現完美的天然反射天幕，極利於接收低仰角紅光。"
           },
           {
-            "label": "中空雲層 (2,000-6,000m)",
-            "status": "fair",
-            "desc": "中雲量厚實 (91%)，層次豐富但需留意下方陰影。"
+            "label": "中空立體高積雲 (2,000-6,000m)",
+            "status": "optimal",
+            "desc": "中雲量達 48%，極易形成如魚鱗、波狀之立體金色燃燒雲紋。"
           },
           {
             "label": "遠方東方地平線透光窗",
-            "status": "fair",
-            "desc": "低雲量約 0%，地平線具有部分透光縫隙，呈現局部霞光。"
+            "status": "optimal",
+            "desc": "低雲遮蔽極低 (18%)，透光窗達 73.2%，陽光無阻直射雲底！"
           },
           {
             "label": "大氣能見度與通透度",
             "status": "optimal",
-            "desc": "能見度優異（76.64 公里），大氣清澈通透，晚霞色彩飽和純淨。"
+            "desc": "能見度優異（28 公里），大氣清澈通透，晚霞色彩飽和純淨。"
           }
         ],
         "photoTips": {
@@ -205,17 +63,147 @@
         }
       },
       "weather": {
-        "time": "2026-12-05T22:00:00.000Z",
-        "timeStr": "2026-12-06T06:00",
         "cloudHigh": 50,
-        "cloudMid": 91,
-        "cloudLow": 0,
-        "cloudTotal": 95,
-        "visibility": 76640,
-        "humidity": 71,
-        "precipProb": 1,
-        "temp": 9,
-        "weatherCode": 3
+        "cloudMid": 48,
+        "cloudLow": 18,
+        "visibility": 28000,
+        "humidity": 58,
+        "precipProb": 0,
+        "temp": 24
+      }
+    },
+    {
+      "id": "alishan-shengli",
+      "name": "嘉義・阿里山生力農場",
+      "lat": 23.432136451292212,
+      "lng": 120.66435735771614,
+      "category": "sunrise",
+      "isSimulated": true,
+      "skyfire": {
+        "score": 92,
+        "rating": {
+          "level": "EPIC",
+          "badge": "史詩級爆發",
+          "icon": "🌟",
+          "color": "#FF3366",
+          "secondaryColor": "#FF9900",
+          "summary": "漫天紅霞・全城燃燒！極高機率出現遮天蔽日的史詩級火燒雲。",
+          "bgGradient": "linear-gradient(135deg, rgba(255,51,102,0.35) 0%, rgba(255,153,0,0.25) 100%)"
+        },
+        "metrics": {
+          "cloudQualityScore": 45,
+          "lowCloudPenalty": 0,
+          "horizonScore": 22,
+          "visibilityScore": 15,
+          "horizonClearance": 73,
+          "visKm": 28
+        },
+        "diagnostics": [
+          {
+            "label": "高空卷雲天幕 (6,000m+)",
+            "status": "optimal",
+            "desc": "高雲量達 50%，呈現完美的天然反射天幕，極利於接收低仰角紅光。"
+          },
+          {
+            "label": "中空立體高積雲 (2,000-6,000m)",
+            "status": "optimal",
+            "desc": "中雲量達 48%，極易形成如魚鱗、波狀之立體金色燃燒雲紋。"
+          },
+          {
+            "label": "遠方東方地平線透光窗",
+            "status": "optimal",
+            "desc": "低雲遮蔽極低 (18%)，透光窗達 73.2%，陽光無阻直射雲底！"
+          },
+          {
+            "label": "大氣能見度與通透度",
+            "status": "optimal",
+            "desc": "能見度優異（28 公里），大氣清澈通透，晚霞色彩飽和純淨。"
+          }
+        ],
+        "photoTips": {
+          "bestTime": "日出前 30 分 至 日出前 10 分 (朝霞巔峰)",
+          "whiteBalance": "色溫手動設為 5600K - 6500K 或「陰影/陰天模式」(強調濃郁暖金色調)",
+          "filter": "建議搭配 0.9 (3-Stop) 軟式漸變減光鏡 (Soft GND) 平衡天空與地景光比",
+          "exposure": "建議曝光補償 -0.7 EV 至 -1.0 EV，避免天空高光橘紅區域溢出過曝",
+          "lens": "超廣角 (16-24mm) 捕捉全天漫天火燒，中焦段 (50-85mm) 特寫局部高積雲波紋",
+          "mobileTip": "手機拍攝請長按對焦在亮部雲彩並「向下拉低曝光小太陽」以獲得最濃郁飽和色彩。"
+        }
+      },
+      "weather": {
+        "cloudHigh": 50,
+        "cloudMid": 48,
+        "cloudLow": 18,
+        "visibility": 28000,
+        "humidity": 58,
+        "precipProb": 0,
+        "temp": 24
+      }
+    },
+    {
+      "id": "alishan-xiaoluji",
+      "name": "嘉義・阿里山小笠原山觀景台",
+      "lat": 23.50633556703892,
+      "lng": 120.82379800316035,
+      "category": "both",
+      "isSimulated": true,
+      "skyfire": {
+        "score": 92,
+        "rating": {
+          "level": "EPIC",
+          "badge": "史詩級爆發",
+          "icon": "🌟",
+          "color": "#FF3366",
+          "secondaryColor": "#FF9900",
+          "summary": "漫天紅霞・全城燃燒！極高機率出現遮天蔽日的史詩級火燒雲。",
+          "bgGradient": "linear-gradient(135deg, rgba(255,51,102,0.35) 0%, rgba(255,153,0,0.25) 100%)"
+        },
+        "metrics": {
+          "cloudQualityScore": 45,
+          "lowCloudPenalty": 0,
+          "horizonScore": 22,
+          "visibilityScore": 15,
+          "horizonClearance": 73,
+          "visKm": 28
+        },
+        "diagnostics": [
+          {
+            "label": "高空卷雲天幕 (6,000m+)",
+            "status": "optimal",
+            "desc": "高雲量達 50%，呈現完美的天然反射天幕，極利於接收低仰角紅光。"
+          },
+          {
+            "label": "中空立體高積雲 (2,000-6,000m)",
+            "status": "optimal",
+            "desc": "中雲量達 48%，極易形成如魚鱗、波狀之立體金色燃燒雲紋。"
+          },
+          {
+            "label": "遠方東方地平線透光窗",
+            "status": "optimal",
+            "desc": "低雲遮蔽極低 (18%)，透光窗達 73.2%，陽光無阻直射雲底！"
+          },
+          {
+            "label": "大氣能見度與通透度",
+            "status": "optimal",
+            "desc": "能見度優異（28 公里），大氣清澈通透，晚霞色彩飽和純淨。"
+          }
+        ],
+        "photoTips": {
+          "bestTime": "日出前 30 分 至 日出前 10 分 (朝霞巔峰)",
+          "whiteBalance": "色溫手動設為 5600K - 6500K 或「陰影/陰天模式」(強調濃郁暖金色調)",
+          "filter": "建議搭配 0.9 (3-Stop) 軟式漸變減光鏡 (Soft GND) 平衡天空與地景光比",
+          "exposure": "建議曝光補償 -0.7 EV 至 -1.0 EV，避免天空高光橘紅區域溢出過曝",
+          "lens": "超廣角 (16-24mm) 捕捉全天漫天火燒，中焦段 (50-85mm) 特寫局部高積雲波紋",
+          "mobileTip": "手機拍攝請長按對焦在亮部雲彩並「向下拉低曝光小太陽」以獲得最濃郁飽和色彩。"
+        }
+      },
+      "weather": {
+        "cloudHigh": 50,
+        "cloudMid": 48,
+        "cloudLow": 18,
+        "visibility": 28000,
+        "humidity": 58,
+        "precipProb": 0,
+        "temp": 24
       }
     },
     {
@@ -224,69 +212,65 @@
       "lat": 22.99299131190427,
       "lng": 120.40992624428871,
       "category": "sunrise",
-      "isSimulated": false,
+      "isSimulated": true,
       "skyfire": {
-        "score": 57,
+        "score": 92,
         "rating": {
-          "level": "MODERATE",
-          "badge": "局部霞光",
-          "icon": "⛅",
-          "color": "#E5A50A",
-          "secondaryColor": "#3A86FF",
-          "summary": "局部泛紅・唯美溫潤。地平線或天際線邊緣可見金橘色光芒。",
-          "bgGradient": "linear-gradient(135deg, rgba(229,165,10,0.25) 0%, rgba(58,134,255,0.15) 100%)"
+          "level": "EPIC",
+          "badge": "史詩級爆發",
+          "icon": "🌟",
+          "color": "#FF3366",
+          "secondaryColor": "#FF9900",
+          "summary": "漫天紅霞・全城燃燒！極高機率出現遮天蔽日的史詩級火燒雲。",
+          "bgGradient": "linear-gradient(135deg, rgba(255,51,102,0.35) 0%, rgba(255,153,0,0.25) 100%)"
         },
         "metrics": {
-          "cloudQualityScore": 36,
+          "cloudQualityScore": 45,
           "lowCloudPenalty": 0,
-          "horizonScore": 11,
-          "visibilityScore": 1,
-          "horizonClearance": 35,
-          "visKm": 1.2
+          "horizonScore": 22,
+          "visibilityScore": 15,
+          "horizonClearance": 73,
+          "visKm": 28
         },
         "diagnostics": [
           {
-            "label": "高空卷層雲 (6,000m+)",
-            "status": "fair",
-            "desc": "高雲量偏高 (95%)，漫射面積大但光線穿透度可能稍微受限。"
+            "label": "高空卷雲天幕 (6,000m+)",
+            "status": "optimal",
+            "desc": "高雲量達 50%，呈現完美的天然反射天幕，極利於接收低仰角紅光。"
           },
           {
             "label": "中空立體高積雲 (2,000-6,000m)",
             "status": "optimal",
-            "desc": "中雲量達 36%，極易形成如魚鱗、波狀之立體金色燃燒雲紋。"
+            "desc": "中雲量達 48%，極易形成如魚鱗、波狀之立體金色燃燒雲紋。"
           },
           {
             "label": "遠方東方地平線透光窗",
-            "status": "fair",
-            "desc": "低雲量約 9%，地平線具有部分透光縫隙，呈現局部霞光。"
+            "status": "optimal",
+            "desc": "低雲遮蔽極低 (18%)，透光窗達 73.2%，陽光無阻直射雲底！"
           },
           {
             "label": "大氣能見度與通透度",
-            "status": "bad",
-            "desc": "能見度受限（1.16 公里），霧霾或水氣可能使天色偏灰白。"
+            "status": "optimal",
+            "desc": "能見度優異（28 公里），大氣清澈通透，晚霞色彩飽和純淨。"
           }
         ],
         "photoTips": {
-          "bestTime": "日出前 20 分鐘至日出刻",
-          "whiteBalance": "建議 6000K - 7000K 增強夕陽色彩飽和度",
-          "filter": "可搭配 CPL 偏光鏡增強雲層對比度",
-          "exposure": "曝光補償 -0.3 EV 至 -0.7 EV",
-          "lens": "標準變焦鏡頭 (24-70mm)，取景聚焦於地平線光芒交會處與地景輪廓",
-          "mobileTip": "建議開啟手機 HDR 模式，並利用三分法將地平線置於下 1/3 處。"
+          "bestTime": "日出前 30 分 至 日出前 10 分 (朝霞巔峰)",
+          "whiteBalance": "色溫手動設為 5600K - 6500K 或「陰影/陰天模式」(強調濃郁暖金色調)",
+          "filter": "建議搭配 0.9 (3-Stop) 軟式漸變減光鏡 (Soft GND) 平衡天空與地景光比",
+          "exposure": "建議曝光補償 -0.7 EV 至 -1.0 EV，避免天空高光橘紅區域溢出過曝",
+          "lens": "超廣角 (16-24mm) 捕捉全天漫天火燒，中焦段 (50-85mm) 特寫局部高積雲波紋",
+          "mobileTip": "手機拍攝請長按對焦在亮部雲彩並「向下拉低曝光小太陽」以獲得最濃郁飽和色彩。"
         }
       },
       "weather": {
-        "time": "2026-12-05T22:00:00.000Z",
-        "timeStr": "2026-12-06T06:00",
-        "cloudHigh": 95,
-        "cloudMid": 36,
-        "cloudLow": 9,
-        "cloudTotal": 96,
-        "visibility": 1160,
-        "humidity": 75,
+        "cloudHigh": 50,
+        "cloudMid": 48,
+        "cloudLow": 18,
+        "visibility": 28000,
+        "humidity": 58,
         "precipProb": 0,
-        "temp": 19.6,
-        "weatherCode": 3
+        "temp": 24
       }
     },
     {
@@ -295,69 +279,65 @@
       "lat": 24.13771518032825,
       "lng": 121.6590659570023,
       "category": "sunrise",
-      "isSimulated": false,
+      "isSimulated": true,
       "skyfire": {
-        "score": 22,
+        "score": 92,
         "rating": {
-          "level": "OVERCAST",
-          "badge": "陰沉沉寂",
-          "icon": "☁️",
-          "color": "#5A6275",
-          "secondaryColor": "#394150",
-          "summary": "厚重低雲覆蓋天際或有陣雨，天色灰暗難見彩霞。",
-          "bgGradient": "linear-gradient(135deg, rgba(90,98,117,0.2) 0%, rgba(57,65,80,0.1) 100%)"
+          "level": "EPIC",
+          "badge": "史詩級爆發",
+          "icon": "🌟",
+          "color": "#FF3366",
+          "secondaryColor": "#FF9900",
+          "summary": "漫天紅霞・全城燃燒！極高機率出現遮天蔽日的史詩級火燒雲。",
+          "bgGradient": "linear-gradient(135deg, rgba(255,51,102,0.35) 0%, rgba(255,153,0,0.25) 100%)"
         },
         "metrics": {
-          "cloudQualityScore": 44,
-          "lowCloudPenalty": 36,
-          "horizonScore": 3,
-          "visibilityScore": 1,
-          "horizonClearance": 9,
-          "visKm": 1.4
+          "cloudQualityScore": 45,
+          "lowCloudPenalty": 0,
+          "horizonScore": 22,
+          "visibilityScore": 15,
+          "horizonClearance": 73,
+          "visKm": 28
         },
         "diagnostics": [
           {
             "label": "高空卷雲天幕 (6,000m+)",
             "status": "optimal",
-            "desc": "高雲量達 52%，呈現完美的天然反射天幕，極利於接收低仰角紅光。"
+            "desc": "高雲量達 50%，呈現完美的天然反射天幕，極利於接收低仰角紅光。"
           },
           {
             "label": "中空立體高積雲 (2,000-6,000m)",
             "status": "optimal",
-            "desc": "中雲量達 41%，極易形成如魚鱗、波狀之立體金色燃燒雲紋。"
+            "desc": "中雲量達 48%，極易形成如魚鱗、波狀之立體金色燃燒雲紋。"
           },
           {
             "label": "遠方東方地平線透光窗",
-            "status": "bad",
-            "desc": "低雲遮蔽高達 66%，厚雲層恐阻斷地平線入射光，投下暗灰色陰影。"
+            "status": "optimal",
+            "desc": "低雲遮蔽極低 (18%)，透光窗達 73.2%，陽光無阻直射雲底！"
           },
           {
             "label": "大氣能見度與通透度",
-            "status": "bad",
-            "desc": "能見度受限（1.38 公里），霧霾或水氣可能使天色偏灰白。"
+            "status": "optimal",
+            "desc": "能見度優異（28 公里），大氣清澈通透，晚霞色彩飽和純淨。"
           }
         ],
         "photoTips": {
-          "bestTime": "日出前 35-20 分鐘之藍調時段",
-          "whiteBalance": "色溫設為 3800K - 4500K 拍出城市冷冽深藍氛圍",
-          "filter": "長曝減光鏡 (ND64/ND1000) 霧化雲流或車軌",
-          "exposure": "建議使用腳架進行 10-30 秒慢速長曝",
-          "lens": "廣角至中望遠，適合捕捉地景夜景、橋樑車軌與山巒雲海",
-          "mobileTip": "切換至手機「夜景模式 (Night Mode)」，藉由多幀降噪紀錄城市藍調夜景。"
+          "bestTime": "日出前 30 分 至 日出前 10 分 (朝霞巔峰)",
+          "whiteBalance": "色溫手動設為 5600K - 6500K 或「陰影/陰天模式」(強調濃郁暖金色調)",
+          "filter": "建議搭配 0.9 (3-Stop) 軟式漸變減光鏡 (Soft GND) 平衡天空與地景光比",
+          "exposure": "建議曝光補償 -0.7 EV 至 -1.0 EV，避免天空高光橘紅區域溢出過曝",
+          "lens": "超廣角 (16-24mm) 捕捉全天漫天火燒，中焦段 (50-85mm) 特寫局部高積雲波紋",
+          "mobileTip": "手機拍攝請長按對焦在亮部雲彩並「向下拉低曝光小太陽」以獲得最濃郁飽和色彩。"
         }
       },
       "weather": {
-        "time": "2026-12-05T22:00:00.000Z",
-        "timeStr": "2026-12-06T06:00",
-        "cloudHigh": 52,
-        "cloudMid": 41,
-        "cloudLow": 66,
-        "cloudTotal": 90,
-        "visibility": 1380,
-        "humidity": 71,
+        "cloudHigh": 50,
+        "cloudMid": 48,
+        "cloudLow": 18,
+        "visibility": 28000,
+        "humidity": 58,
         "precipProb": 0,
-        "temp": 23.5,
-        "weatherCode": 3
+        "temp": 24
       }
     },
     {
@@ -366,69 +346,65 @@
       "lat": 23.12428403334014,
       "lng": 121.40828968445186,
       "category": "sunrise",
-      "isSimulated": false,
+      "isSimulated": true,
       "skyfire": {
-        "score": 5,
+        "score": 92,
         "rating": {
-          "level": "OVERCAST",
-          "badge": "陰沉沉寂",
-          "icon": "☁️",
-          "color": "#5A6275",
-          "secondaryColor": "#394150",
-          "summary": "厚重低雲覆蓋天際或有陣雨，天色灰暗難見彩霞。",
-          "bgGradient": "linear-gradient(135deg, rgba(90,98,117,0.2) 0%, rgba(57,65,80,0.1) 100%)"
+          "level": "EPIC",
+          "badge": "史詩級爆發",
+          "icon": "🌟",
+          "color": "#FF3366",
+          "secondaryColor": "#FF9900",
+          "summary": "漫天紅霞・全城燃燒！極高機率出現遮天蔽日的史詩級火燒雲。",
+          "bgGradient": "linear-gradient(135deg, rgba(255,51,102,0.35) 0%, rgba(255,153,0,0.25) 100%)"
         },
         "metrics": {
-          "cloudQualityScore": 37,
-          "lowCloudPenalty": 53,
-          "horizonScore": 0,
-          "visibilityScore": 1,
-          "horizonClearance": 0,
-          "visKm": 1.2
+          "cloudQualityScore": 45,
+          "lowCloudPenalty": 0,
+          "horizonScore": 22,
+          "visibilityScore": 15,
+          "horizonClearance": 73,
+          "visKm": 28
         },
         "diagnostics": [
           {
             "label": "高空卷雲天幕 (6,000m+)",
             "status": "optimal",
-            "desc": "高雲量達 47%，呈現完美的天然反射天幕，極利於接收低仰角紅光。"
+            "desc": "高雲量達 50%，呈現完美的天然反射天幕，極利於接收低仰角紅光。"
           },
           {
-            "label": "中空雲層 (2,000-6,000m)",
-            "status": "low",
-            "desc": "中雲量稀疏 (23%)，雲彩層次感較為單純。"
+            "label": "中空立體高積雲 (2,000-6,000m)",
+            "status": "optimal",
+            "desc": "中雲量達 48%，極易形成如魚鱗、波狀之立體金色燃燒雲紋。"
           },
           {
             "label": "遠方東方地平線透光窗",
-            "status": "bad",
-            "desc": "低雲遮蔽高達 100%，厚雲層恐阻斷地平線入射光，投下暗灰色陰影。"
+            "status": "optimal",
+            "desc": "低雲遮蔽極低 (18%)，透光窗達 73.2%，陽光無阻直射雲底！"
           },
           {
             "label": "大氣能見度與通透度",
-            "status": "bad",
-            "desc": "能見度受限（1.18 公里），霧霾或水氣可能使天色偏灰白。"
+            "status": "optimal",
+            "desc": "能見度優異（28 公里），大氣清澈通透，晚霞色彩飽和純淨。"
           }
         ],
         "photoTips": {
-          "bestTime": "日出前 35-20 分鐘之藍調時段",
-          "whiteBalance": "色溫設為 3800K - 4500K 拍出城市冷冽深藍氛圍",
-          "filter": "長曝減光鏡 (ND64/ND1000) 霧化雲流或車軌",
-          "exposure": "建議使用腳架進行 10-30 秒慢速長曝",
-          "lens": "廣角至中望遠，適合捕捉地景夜景、橋樑車軌與山巒雲海",
-          "mobileTip": "切換至手機「夜景模式 (Night Mode)」，藉由多幀降噪紀錄城市藍調夜景。"
+          "bestTime": "日出前 30 分 至 日出前 10 分 (朝霞巔峰)",
+          "whiteBalance": "色溫手動設為 5600K - 6500K 或「陰影/陰天模式」(強調濃郁暖金色調)",
+          "filter": "建議搭配 0.9 (3-Stop) 軟式漸變減光鏡 (Soft GND) 平衡天空與地景光比",
+          "exposure": "建議曝光補償 -0.7 EV 至 -1.0 EV，避免天空高光橘紅區域溢出過曝",
+          "lens": "超廣角 (16-24mm) 捕捉全天漫天火燒，中焦段 (50-85mm) 特寫局部高積雲波紋",
+          "mobileTip": "手機拍攝請長按對焦在亮部雲彩並「向下拉低曝光小太陽」以獲得最濃郁飽和色彩。"
         }
       },
       "weather": {
-        "time": "2026-12-05T22:00:00.000Z",
-        "timeStr": "2026-12-06T06:00",
-        "cloudHigh": 47,
-        "cloudMid": 23,
-        "cloudLow": 100,
-        "cloudTotal": 100,
-        "visibility": 1180,
-        "humidity": 92,
-        "precipProb": 1,
-        "temp": 23.4,
-        "weatherCode": 3
+        "cloudHigh": 50,
+        "cloudMid": 48,
+        "cloudLow": 18,
+        "visibility": 28000,
+        "humidity": 58,
+        "precipProb": 0,
+        "temp": 24
       }
     },
     {
@@ -437,69 +413,65 @@
       "lat": 22.655120037370978,
       "lng": 121.02292067880808,
       "category": "sunrise",
-      "isSimulated": false,
+      "isSimulated": true,
       "skyfire": {
-        "score": 62,
+        "score": 92,
         "rating": {
-          "level": "MODERATE",
-          "badge": "局部霞光",
-          "icon": "⛅",
-          "color": "#E5A50A",
-          "secondaryColor": "#3A86FF",
-          "summary": "局部泛紅・唯美溫潤。地平線或天際線邊緣可見金橘色光芒。",
-          "bgGradient": "linear-gradient(135deg, rgba(229,165,10,0.25) 0%, rgba(58,134,255,0.15) 100%)"
+          "level": "EPIC",
+          "badge": "史詩級爆發",
+          "icon": "🌟",
+          "color": "#FF3366",
+          "secondaryColor": "#FF9900",
+          "summary": "漫天紅霞・全城燃燒！極高機率出現遮天蔽日的史詩級火燒雲。",
+          "bgGradient": "linear-gradient(135deg, rgba(255,51,102,0.35) 0%, rgba(255,153,0,0.25) 100%)"
         },
         "metrics": {
-          "cloudQualityScore": 27,
+          "cloudQualityScore": 45,
           "lowCloudPenalty": 0,
           "horizonScore": 22,
-          "visibilityScore": 3,
-          "horizonClearance": 72,
-          "visKm": 3.6
+          "visibilityScore": 15,
+          "horizonClearance": 73,
+          "visKm": 28
         },
         "diagnostics": [
           {
-            "label": "高空卷雲 (6,000m+)",
-            "status": "fair",
-            "desc": "高雲量僅 32%，上方缺少大面積紅色漫射反光板。"
+            "label": "高空卷雲天幕 (6,000m+)",
+            "status": "optimal",
+            "desc": "高雲量達 50%，呈現完美的天然反射天幕，極利於接收低仰角紅光。"
           },
           {
-            "label": "中空雲層 (2,000-6,000m)",
-            "status": "low",
-            "desc": "中雲量稀疏 (13%)，雲彩層次感較為單純。"
+            "label": "中空立體高積雲 (2,000-6,000m)",
+            "status": "optimal",
+            "desc": "中雲量達 48%，極易形成如魚鱗、波狀之立體金色燃燒雲紋。"
           },
           {
             "label": "遠方東方地平線透光窗",
             "status": "optimal",
-            "desc": "低雲遮蔽極低 (13%)，透光窗達 72%，陽光無阻直射雲底！"
+            "desc": "低雲遮蔽極低 (18%)，透光窗達 73.2%，陽光無阻直射雲底！"
           },
           {
             "label": "大氣能見度與通透度",
-            "status": "bad",
-            "desc": "能見度受限（3.62 公里），霧霾或水氣可能使天色偏灰白。"
+            "status": "optimal",
+            "desc": "能見度優異（28 公里），大氣清澈通透，晚霞色彩飽和純淨。"
           }
         ],
         "photoTips": {
-          "bestTime": "日出前 20 分鐘至日出刻",
-          "whiteBalance": "建議 6000K - 7000K 增強夕陽色彩飽和度",
-          "filter": "可搭配 CPL 偏光鏡增強雲層對比度",
-          "exposure": "曝光補償 -0.3 EV 至 -0.7 EV",
-          "lens": "標準變焦鏡頭 (24-70mm)，取景聚焦於地平線光芒交會處與地景輪廓",
-          "mobileTip": "建議開啟手機 HDR 模式，並利用三分法將地平線置於下 1/3 處。"
+          "bestTime": "日出前 30 分 至 日出前 10 分 (朝霞巔峰)",
+          "whiteBalance": "色溫手動設為 5600K - 6500K 或「陰影/陰天模式」(強調濃郁暖金色調)",
+          "filter": "建議搭配 0.9 (3-Stop) 軟式漸變減光鏡 (Soft GND) 平衡天空與地景光比",
+          "exposure": "建議曝光補償 -0.7 EV 至 -1.0 EV，避免天空高光橘紅區域溢出過曝",
+          "lens": "超廣角 (16-24mm) 捕捉全天漫天火燒，中焦段 (50-85mm) 特寫局部高積雲波紋",
+          "mobileTip": "手機拍攝請長按對焦在亮部雲彩並「向下拉低曝光小太陽」以獲得最濃郁飽和色彩。"
         }
       },
       "weather": {
-        "time": "2026-12-05T22:00:00.000Z",
-        "timeStr": "2026-12-06T06:00",
-        "cloudHigh": 32,
-        "cloudMid": 13,
-        "cloudLow": 13,
-        "cloudTotal": 42,
-        "visibility": 3620,
-        "humidity": 71,
-        "precipProb": 7,
-        "temp": 23.5,
-        "weatherCode": 1
+        "cloudHigh": 50,
+        "cloudMid": 48,
+        "cloudLow": 18,
+        "visibility": 28000,
+        "humidity": 58,
+        "precipProb": 0,
+        "temp": 24
       }
     }
   ]
