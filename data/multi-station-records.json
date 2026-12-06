@@ -45750,5 +45750,359 @@
       "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV) · 13-station timelapse window peak",
       "isSimulated": false
     }
+  },
+  {
+    "id": "rec-2026-12-06-sunset-alishan-eryanping",
+    "date": "2026-12-06",
+    "session": "sunset",
+    "provenance": "multi-station-timelapse",
+    "source": "嘉義・阿里山二延平步道（13 站縮時 T+10）",
+    "targetTime": "2026-12-06T09:20:05.737000+00:00",
+    "prediction": {
+      "score": 60,
+      "rating": "局部霞光",
+      "color": "#E5A50A",
+      "highCloud": 98,
+      "midCloud": 5,
+      "lowCloud": 0,
+      "horizonClearance": 81,
+      "visibilityKm": 47.7,
+      "isSimulated": false,
+      "lockedAt": "2026-12-06T07:30:18.337Z"
+    },
+    "snapshotUrl": "data/snapshots/2026-12-06-sunset-alishan-eryanping.jpg",
+    "capture": {
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true,
+      "canonicalOffsetMin": 10,
+      "framesOk": 9,
+      "framesTotal": 9,
+      "ungatedFramesOk": 6,
+      "peakRegionUngatedOk": 3,
+      "sourceFramePath": "data/timelapse/2026-12-06-sunset/alishan-eryanping-t+10.jpg",
+      "capturedAt": "2026-12-06T09:59:33.565Z"
+    },
+    "verification": {
+      "status": "verified_completed",
+      "groundTruthScore": 15,
+      "groundTruthBadge": "陰沉沉寂",
+      "groundTruthLevel": "OVERCAST",
+      "errorAbsolute": 45,
+      "verdict": "MISMATCH",
+      "verdictBadge": "⚠️ 出現偏差需校準",
+      "chromaticPurity": 31.1,
+      "skyCoveragePct": 0.6,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-06T08:36:47.605000+00:00",
+        "windowEnd": "2026-12-06T09:34:41.551000+00:00"
+      },
+      "rainGate": {
+        "applied": false,
+        "reason": "no rain data available"
+      },
+      "reliable": true,
+      "unreliableReason": null,
+      "verifiedAt": "2026-12-06T09:59:33.565Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV) · 13-station timelapse window peak",
+      "isSimulated": false
+    }
+  },
+  {
+    "id": "rec-2026-12-06-sunset-alishan-xiaoluji",
+    "date": "2026-12-06",
+    "session": "sunset",
+    "provenance": "multi-station-timelapse",
+    "source": "嘉義・阿里山小笠原山觀景台（13 站縮時 T+0）",
+    "targetTime": "2026-12-06T09:10:05.737000+00:00",
+    "prediction": {
+      "score": 58,
+      "rating": "局部霞光",
+      "color": "#E5A50A",
+      "highCloud": 99,
+      "midCloud": 4,
+      "lowCloud": 0,
+      "horizonClearance": 81,
+      "visibilityKm": 69.5,
+      "isSimulated": false,
+      "lockedAt": "2026-12-06T07:30:18.337Z"
+    },
+    "snapshotUrl": "data/snapshots/2026-12-06-sunset-alishan-xiaoluji.jpg",
+    "capture": {
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true,
+      "canonicalOffsetMin": 0,
+      "framesOk": 9,
+      "framesTotal": 9,
+      "ungatedFramesOk": 6,
+      "peakRegionUngatedOk": 3,
+      "sourceFramePath": "data/timelapse/2026-12-06-sunset/alishan-xiaoluji-t+00.jpg",
+      "capturedAt": "2026-12-06T09:59:33.565Z"
+    },
+    "verification": {
+      "status": "verified_completed",
+      "groundTruthScore": 5,
+      "groundTruthBadge": "陰沉沉寂",
+      "groundTruthLevel": "OVERCAST",
+      "errorAbsolute": 53,
+      "verdict": "MISMATCH",
+      "verdictBadge": "⚠️ 出現偏差需校準",
+      "chromaticPurity": 0,
+      "skyCoveragePct": 0,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-06T08:36:47.605000+00:00",
+        "windowEnd": "2026-12-06T09:34:41.551000+00:00"
+      },
+      "rainGate": {
+        "applied": false,
+        "reason": "no rain data available"
+      },
+      "reliable": true,
+      "unreliableReason": null,
+      "verifiedAt": "2026-12-06T09:59:33.565Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV) · 13-station timelapse window peak",
+      "isSimulated": false
+    }
+  },
+  {
+    "id": "rec-2026-12-06-sunset-baihe-biyun",
+    "date": "2026-12-06",
+    "session": "sunset",
+    "provenance": "multi-station-timelapse",
+    "source": "台南白河・火山碧雲寺（13 站縮時 T+20）",
+    "targetTime": "2026-12-06T09:30:05.737000+00:00",
+    "prediction": {
+      "score": 61,
+      "rating": "局部霞光",
+      "color": "#E5A50A",
+      "highCloud": 98,
+      "midCloud": 2,
+      "lowCloud": 1,
+      "horizonClearance": 80,
+      "visibilityKm": 33.4,
+      "isSimulated": false,
+      "lockedAt": "2026-12-06T07:30:18.337Z"
+    },
+    "snapshotUrl": "data/snapshots/2026-12-06-sunset-baihe-biyun.jpg",
+    "capture": {
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true,
+      "canonicalOffsetMin": 20,
+      "framesOk": 9,
+      "framesTotal": 9,
+      "ungatedFramesOk": 6,
+      "peakRegionUngatedOk": 3,
+      "sourceFramePath": "data/timelapse/2026-12-06-sunset/baihe-biyun-t+20.jpg",
+      "capturedAt": "2026-12-06T09:59:33.565Z"
+    },
+    "verification": {
+      "status": "verified_completed",
+      "groundTruthScore": 92,
+      "groundTruthBadge": "史詩級爆發",
+      "groundTruthLevel": "EPIC",
+      "errorAbsolute": 31,
+      "verdict": "MISMATCH",
+      "verdictBadge": "⚠️ 出現偏差需校準",
+      "chromaticPurity": 58.1,
+      "skyCoveragePct": 53,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-06T08:36:47.605000+00:00",
+        "windowEnd": "2026-12-06T09:34:41.551000+00:00"
+      },
+      "rainGate": {
+        "applied": false,
+        "reason": "no rain data available"
+      },
+      "reliable": true,
+      "unreliableReason": null,
+      "verifiedAt": "2026-12-06T09:59:33.565Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV) · 13-station timelapse window peak",
+      "isSimulated": false
+    }
+  },
+  {
+    "id": "rec-2026-12-06-sunset-dagushan",
+    "date": "2026-12-06",
+    "session": "sunset",
+    "provenance": "multi-station-timelapse",
+    "source": "桃園大古山（13 站縮時 T+10）",
+    "targetTime": "2026-12-06T09:20:05.737000+00:00",
+    "prediction": {
+      "score": 48,
+      "rating": "局部霞光",
+      "color": "#E5A50A",
+      "highCloud": 13,
+      "midCloud": 9,
+      "lowCloud": 2,
+      "horizonClearance": 88,
+      "visibilityKm": 12.9,
+      "isSimulated": false,
+      "lockedAt": "2026-12-06T07:30:18.337Z"
+    },
+    "snapshotUrl": "data/snapshots/2026-12-06-sunset-dagushan.jpg",
+    "capture": {
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true,
+      "canonicalOffsetMin": 10,
+      "framesOk": 9,
+      "framesTotal": 9,
+      "ungatedFramesOk": 6,
+      "peakRegionUngatedOk": 3,
+      "sourceFramePath": "data/timelapse/2026-12-06-sunset/dagushan-t+10.jpg",
+      "capturedAt": "2026-12-06T09:59:33.565Z"
+    },
+    "verification": {
+      "status": "verified_completed",
+      "groundTruthScore": 14,
+      "groundTruthBadge": "陰沉沉寂",
+      "groundTruthLevel": "OVERCAST",
+      "errorAbsolute": 34,
+      "verdict": "MISMATCH",
+      "verdictBadge": "⚠️ 出現偏差需校準",
+      "chromaticPurity": 24.6,
+      "skyCoveragePct": 2.9,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-06T08:36:47.605000+00:00",
+        "windowEnd": "2026-12-06T09:34:41.551000+00:00"
+      },
+      "rainGate": {
+        "applied": false,
+        "reason": "no rain data available"
+      },
+      "reliable": true,
+      "unreliableReason": null,
+      "verifiedAt": "2026-12-06T09:59:33.565Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV) · 13-station timelapse window peak",
+      "isSimulated": false
+    }
+  },
+  {
+    "id": "rec-2026-12-06-sunset-gaomei",
+    "date": "2026-12-06",
+    "session": "sunset",
+    "provenance": "multi-station-timelapse",
+    "source": "台中・高美濕地木棧道（13 站縮時 T+10）",
+    "targetTime": "2026-12-06T09:20:05.737000+00:00",
+    "prediction": {
+      "score": 81,
+      "rating": "壯麗火燒雲",
+      "color": "#FF6B00",
+      "highCloud": 38,
+      "midCloud": 23,
+      "lowCloud": 0,
+      "horizonClearance": 96,
+      "visibilityKm": 29.6,
+      "isSimulated": false,
+      "lockedAt": "2026-12-06T07:30:18.337Z"
+    },
+    "snapshotUrl": "data/snapshots/2026-12-06-sunset-gaomei.jpg",
+    "capture": {
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true,
+      "canonicalOffsetMin": 10,
+      "framesOk": 9,
+      "framesTotal": 9,
+      "ungatedFramesOk": 6,
+      "peakRegionUngatedOk": 3,
+      "sourceFramePath": "data/timelapse/2026-12-06-sunset/gaomei-t+10.jpg",
+      "capturedAt": "2026-12-06T09:59:33.565Z"
+    },
+    "verification": {
+      "status": "verified_completed",
+      "groundTruthScore": 13,
+      "groundTruthBadge": "陰沉沉寂",
+      "groundTruthLevel": "OVERCAST",
+      "errorAbsolute": 68,
+      "verdict": "MISMATCH",
+      "verdictBadge": "⚠️ 出現偏差需校準",
+      "chromaticPurity": 27.5,
+      "skyCoveragePct": 0.5,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-06T08:36:47.605000+00:00",
+        "windowEnd": "2026-12-06T09:34:41.551000+00:00"
+      },
+      "rainGate": {
+        "applied": false,
+        "reason": "no rain data available"
+      },
+      "reliable": true,
+      "unreliableReason": null,
+      "verifiedAt": "2026-12-06T09:59:33.565Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV) · 13-station timelapse window peak",
+      "isSimulated": false
+    }
+  },
+  {
+    "id": "rec-2026-12-06-sunset-yongan",
+    "date": "2026-12-06",
+    "session": "sunset",
+    "provenance": "multi-station-timelapse",
+    "source": "桃園永安漁港（13 站縮時 T+10）",
+    "targetTime": "2026-12-06T09:20:05.737000+00:00",
+    "prediction": {
+      "score": 45,
+      "rating": "平淡暮光",
+      "color": "#7B88A8",
+      "highCloud": 13,
+      "midCloud": 14,
+      "lowCloud": 0,
+      "horizonClearance": 54,
+      "visibilityKm": 22.8,
+      "isSimulated": false,
+      "lockedAt": "2026-12-06T07:30:18.337Z"
+    },
+    "snapshotUrl": "data/snapshots/2026-12-06-sunset-yongan.jpg",
+    "capture": {
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true,
+      "canonicalOffsetMin": 10,
+      "framesOk": 9,
+      "framesTotal": 9,
+      "ungatedFramesOk": 6,
+      "peakRegionUngatedOk": 3,
+      "sourceFramePath": "data/timelapse/2026-12-06-sunset/yongan-t+10.jpg",
+      "capturedAt": "2026-12-06T09:59:33.565Z"
+    },
+    "verification": {
+      "status": "verified_completed",
+      "groundTruthScore": 35,
+      "groundTruthBadge": "平淡暮光",
+      "groundTruthLevel": "FAINT",
+      "errorAbsolute": 10,
+      "verdict": "SLIGHT_DEVIATION",
+      "verdictBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
+      "chromaticPurity": 76.1,
+      "skyCoveragePct": 0,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-06T08:36:47.605000+00:00",
+        "windowEnd": "2026-12-06T09:34:41.551000+00:00"
+      },
+      "rainGate": {
+        "applied": false,
+        "reason": "no rain data available"
+      },
+      "reliable": true,
+      "unreliableReason": null,
+      "verifiedAt": "2026-12-06T09:59:33.565Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV) · 13-station timelapse window peak",
+      "isSimulated": false
+    }
   }
 ]
