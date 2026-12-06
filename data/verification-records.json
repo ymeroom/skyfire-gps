@@ -22,23 +22,23 @@
       "width": 640,
       "height": 360,
       "fileName": "2026-12-06-sunset.jpg",
-      "sha256": "abe52ebe5df0c2d192faf183fbd358a079c55172d2ebe0d7bfa8976e6cb2bcbd",
-      "capturedAt": "2026-12-06T09:45:13.160Z",
-      "offsetMinutes": 39,
+      "sha256": "dc6c0b40a30ff86d07adc115d56ecbbb688d09bbf1d6746f9fa8436cf159e4e4",
+      "capturedAt": "2026-12-06T13:00:05.294Z",
+      "offsetMinutes": 234,
       "kind": "youtube-live-frame",
       "fidelity": "exact",
       "validated": true
     },
     "verification": {
       "status": "verified_completed",
-      "groundTruthScore": 15,
+      "groundTruthScore": 16,
       "groundTruthBadge": "陰沉沉寂",
       "groundTruthLevel": "OVERCAST",
-      "errorAbsolute": 59,
+      "errorAbsolute": 58,
       "verdict": "MISMATCH",
       "verdictBadge": "⚠️ 出現偏差需校準",
-      "chromaticPurity": 28.3,
-      "skyCoveragePct": 2.3,
+      "chromaticPurity": 28.8,
+      "skyCoveragePct": 2.6,
       "nightGate": {
         "applied": false,
         "reason": "within twilight window",
@@ -49,7 +49,7 @@
         "applied": false,
         "reason": "no rain data available"
       },
-      "verifiedAt": "2026-12-06T09:45:36.335Z",
+      "verifiedAt": "2026-12-06T13:00:21.892Z",
       "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
       "isSimulated": false
     }
