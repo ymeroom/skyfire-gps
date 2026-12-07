@@ -19,26 +19,26 @@
     },
     "snapshotUrl": "data/snapshots/2026-12-07-sunrise.jpg",
     "capture": {
-      "width": 1920,
-      "height": 1080,
+      "width": 640,
+      "height": 360,
       "fileName": "2026-12-07-sunrise.jpg",
-      "sha256": "4faf57e8de60d2be7db75f67f8139348183b9ff1481d3f83c56952583b683608",
-      "capturedAt": "2026-12-06T22:10:04.440Z",
-      "offsetMinutes": -17,
+      "sha256": "6094d31d7fed93aac0a2de28e3339a259cb67c7b3610a54083568f7961be5d8a",
+      "capturedAt": "2026-12-07T01:00:04.040Z",
+      "offsetMinutes": 153,
       "kind": "youtube-live-frame",
       "fidelity": "exact",
       "validated": true
     },
     "verification": {
       "status": "verified_completed",
-      "groundTruthScore": 36,
-      "groundTruthBadge": "平淡暮光",
-      "groundTruthLevel": "FAINT",
-      "errorAbsolute": 56,
+      "groundTruthScore": 18,
+      "groundTruthBadge": "陰沉沉寂",
+      "groundTruthLevel": "OVERCAST",
+      "errorAbsolute": 74,
       "verdict": "MISMATCH",
       "verdictBadge": "⚠️ 出現偏差需校準",
-      "chromaticPurity": 52.5,
-      "skyCoveragePct": 8.4,
+      "chromaticPurity": 39.5,
+      "skyCoveragePct": 0,
       "nightGate": {
         "applied": false,
         "reason": "within twilight window",
@@ -47,9 +47,12 @@
       },
       "rainGate": {
         "applied": false,
-        "reason": "no rain data available"
+        "reason": "not raining",
+        "isRaining": false,
+        "precipitationMm": 0,
+        "weatherCode": 45
       },
-      "verifiedAt": "2026-12-06T22:10:32.042Z",
+      "verifiedAt": "2026-12-07T01:00:13.235Z",
       "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
       "isSimulated": false
     }
