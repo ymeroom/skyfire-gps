@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "session": "sunrise",
-  "lockedAt": "2026-12-07T15:45:05.047Z",
+  "lockedAt": "2026-12-08T15:45:08.178Z",
   "skyfire": {
-    "score": 35,
+    "score": 5,
     "rating": {
-      "level": "FAINT",
-      "badge": "平淡暮光",
-      "icon": "🌤️",
-      "color": "#7B88A8",
-      "secondaryColor": "#A0AEC0",
-      "summary": "雲量偏少或光線受阻，主要為漸層藍調或柔和微光。",
-      "bgGradient": "linear-gradient(135deg, rgba(123,136,168,0.2) 0%, rgba(160,174,192,0.1) 100%)"
+      "level": "OVERCAST",
+      "badge": "陰沉沉寂",
+      "icon": "☁️",
+      "color": "#5A6275",
+      "secondaryColor": "#394150",
+      "summary": "厚重低雲覆蓋天際或有陣雨，天色灰暗難見彩霞。",
+      "bgGradient": "linear-gradient(135deg, rgba(90,98,117,0.2) 0%, rgba(57,65,80,0.1) 100%)"
     },
     "metrics": {
-      "cloudQualityScore": 6,
-      "lowCloudPenalty": 0,
-      "horizonScore": 14,
-      "visibilityScore": 8,
-      "horizonClearance": 48,
-      "visKm": 11.5
+      "cloudQualityScore": 27,
+      "lowCloudPenalty": 53,
+      "horizonScore": 0,
+      "visibilityScore": 3,
+      "horizonClearance": 0,
+      "visKm": 3.9
     },
     "diagnostics": [
       {
         "label": "高空卷雲 (6,000m+)",
-        "status": "low",
-        "desc": "高雲量僅 3%，上方缺少大面積紅色漫射反光板。"
+        "status": "fair",
+        "desc": "高雲量僅 16%，上方缺少大面積紅色漫射反光板。"
       },
       {
-        "label": "中空雲層 (2,000-6,000m)",
-        "status": "low",
-        "desc": "中雲量稀疏 (7%)，雲彩層次感較為單純。"
+        "label": "中空立體高積雲 (2,000-6,000m)",
+        "status": "optimal",
+        "desc": "中雲量達 30%，極易形成如魚鱗、波狀之立體金色燃燒雲紋。"
       },
       {
         "label": "遠方東方地平線透光窗",
-        "status": "fair",
-        "desc": "低雲量約 10%，地平線具有部分透光縫隙，呈現局部霞光。"
+        "status": "bad",
+        "desc": "低雲遮蔽高達 100%，厚雲層恐阻斷地平線入射光，投下暗灰色陰影。"
       },
       {
         "label": "大氣能見度與通透度",
-        "status": "fair",
-        "desc": "能見度正常（11.52 公里），色彩呈現良好。"
+        "status": "bad",
+        "desc": "能見度受限（3.9 公里），霧霾或水氣可能使天色偏灰白。"
       }
     ],
     "photoTips": {
@@ -53,16 +53,16 @@
     }
   },
   "weather": {
-    "time": "2026-12-07T22:00:00.000Z",
-    "timeStr": "2026-12-08T06:00",
-    "cloudHigh": 3,
-    "cloudMid": 7,
-    "cloudLow": 10,
-    "cloudTotal": 19,
-    "visibility": 11520,
-    "humidity": 98,
-    "precipProb": 1,
-    "temp": 21.4,
-    "weatherCode": 0
+    "time": "2026-12-08T22:00:00.000Z",
+    "timeStr": "2026-12-09T06:00",
+    "cloudHigh": 16,
+    "cloudMid": 30,
+    "cloudLow": 100,
+    "cloudTotal": 100,
+    "visibility": 3900,
+    "humidity": 93,
+    "precipProb": 16,
+    "temp": 23,
+    "weatherCode": 51
   }
 }
