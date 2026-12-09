@@ -1,5 +1,63 @@
 [
   {
+    "id": "rec-2026-12-10-sunrise",
+    "date": "2026-12-10",
+    "session": "sunrise",
+    "targetTime": "2026-12-09T22:29:15.909Z",
+    "source": "象山看台北 101（4K 官方即時影像）",
+    "prediction": {
+      "score": 5,
+      "rating": "陰沉沉寂",
+      "color": "#5A6275",
+      "highCloud": 56,
+      "midCloud": 72,
+      "lowCloud": 100,
+      "horizonClearance": 0,
+      "visibilityKm": 3.9,
+      "isSimulated": false,
+      "lockedAt": "2026-12-09T15:45:05.837Z"
+    },
+    "snapshotUrl": "data/snapshots/2026-12-10-sunrise.jpg",
+    "capture": {
+      "width": 1920,
+      "height": 1080,
+      "fileName": "2026-12-10-sunrise.jpg",
+      "sha256": "023f6ebbed7ab3e1d4f827f9e2b786c5cdb1530a7aa7518cd80e827613024c0a",
+      "capturedAt": "2026-12-09T22:10:04.678Z",
+      "offsetMinutes": -19,
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true
+    },
+    "verification": {
+      "status": "verified_completed",
+      "groundTruthScore": 25,
+      "groundTruthBadge": "陰沉沉寂",
+      "groundTruthLevel": "OVERCAST",
+      "errorAbsolute": 20,
+      "verdict": "MISMATCH",
+      "verdictBadge": "⚠️ 出現偏差需校準",
+      "chromaticPurity": 37.1,
+      "skyCoveragePct": 6.9,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-09T22:04:20.772000+00:00",
+        "windowEnd": "2026-12-09T23:03:04.513000+00:00"
+      },
+      "rainGate": {
+        "applied": false,
+        "reason": "already at or below rain cap",
+        "isRaining": true,
+        "precipitationMm": 0.1,
+        "weatherCode": 51
+      },
+      "verifiedAt": "2026-12-09T22:10:17.954Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
+      "isSimulated": false
+    }
+  },
+  {
     "id": "rec-2026-12-09-sunset",
     "date": "2026-12-09",
     "session": "sunset",
@@ -5119,64 +5177,6 @@
         "weatherCode": 0
       },
       "verifiedAt": "2026-09-30T13:00:57.437Z",
-      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
-      "isSimulated": false
-    }
-  },
-  {
-    "id": "rec-2026-09-30-sunrise",
-    "date": "2026-09-30",
-    "session": "sunrise",
-    "targetTime": "2026-09-29T21:46:27.994Z",
-    "source": "象山看台北 101（4K 官方即時影像）",
-    "prediction": {
-      "score": 5,
-      "rating": "陰沉沉寂",
-      "color": "#5A6275",
-      "highCloud": 0,
-      "midCloud": 0,
-      "lowCloud": 99,
-      "horizonClearance": 0,
-      "visibilityKm": 0.1,
-      "isSimulated": false,
-      "lockedAt": "2026-09-29T15:45:05.715Z"
-    },
-    "snapshotUrl": "data/snapshots/2026-09-30-sunrise.jpg",
-    "capture": {
-      "width": 640,
-      "height": 360,
-      "fileName": "2026-09-30-sunrise.jpg",
-      "sha256": "118b407e3a5f7a76e3aa80cb1ce8849875011f19b2ad18baba7d44081f24a538",
-      "capturedAt": "2026-09-30T01:00:04.935Z",
-      "offsetMinutes": 194,
-      "kind": "youtube-live-frame",
-      "fidelity": "exact",
-      "validated": true
-    },
-    "verification": {
-      "status": "verified_completed",
-      "groundTruthScore": 19,
-      "groundTruthBadge": "陰沉沉寂",
-      "groundTruthLevel": "OVERCAST",
-      "errorAbsolute": 14,
-      "verdict": "SLIGHT_DEVIATION",
-      "verdictBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
-      "chromaticPurity": 39.8,
-      "skyCoveragePct": 0,
-      "nightGate": {
-        "applied": false,
-        "reason": "within twilight window",
-        "windowStart": "2026-09-29T21:23:38.892000+00:00",
-        "windowEnd": "2026-09-29T22:16:43.040000+00:00"
-      },
-      "rainGate": {
-        "applied": false,
-        "reason": "not raining",
-        "isRaining": false,
-        "precipitationMm": 0,
-        "weatherCode": 1
-      },
-      "verifiedAt": "2026-09-30T01:00:19.720Z",
       "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
       "isSimulated": false
     }
