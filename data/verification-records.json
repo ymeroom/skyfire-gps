@@ -23,8 +23,8 @@
       "height": 360,
       "fileName": "2026-12-09-sunset.jpg",
       "sha256": "307e89b328b723ed712c44caf9691df9d0e8e7e25b00e6d6b52e1cac46986676",
-      "capturedAt": "2026-12-09T09:45:04.364Z",
-      "offsetMinutes": 39,
+      "capturedAt": "2026-12-09T13:00:05.330Z",
+      "offsetMinutes": 234,
       "kind": "youtube-live-frame",
       "fidelity": "exact",
       "validated": true
@@ -49,7 +49,7 @@
         "applied": false,
         "reason": "no rain data available"
       },
-      "verifiedAt": "2026-12-09T09:45:14.952Z",
+      "verifiedAt": "2026-12-09T13:00:19.832Z",
       "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
       "isSimulated": false
     }
