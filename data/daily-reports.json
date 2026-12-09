@@ -4,7 +4,7 @@
     "date": "2026-12-09",
     "session": "sunset",
     "sessionLabel": "傍晚日落",
-    "publishedAt": "2026-12-09T17:45:15.276935",
+    "publishedAt": "2026-12-09T17:59:59.245271",
     "publishTimeLabel": "21:00 定時發布",
     "title": "2026-12-09 傍晚日落實況觀測 vs. 模型預報總結",
     "verificationStatus": "insufficient",
@@ -22,9 +22,75 @@
       "verdictBadge": "❔ 有效樣本不足，不評模型",
       "color": "#94A3B8",
       "stationsVerified": 1,
-      "stationsTotal": 1
+      "stationsTotal": 7
     },
     "stations": [
+      {
+        "name": "嘉義・阿里山二延平步道",
+        "icon": "🌄",
+        "tag": "嘉義阿里山・二延平雲海",
+        "phasePrep": "模型預報 93 分（史詩級爆發）｜高雲 62% 低雲 12%",
+        "phasePeak": "實測光學 5 分（陰沉沉寂）",
+        "phasePost": "—",
+        "forecast": "93 分",
+        "verdict": "◽ 不列入統計（模擬預測 / 證據不足）",
+        "reliable": false
+      },
+      {
+        "name": "嘉義・阿里山小笠原山觀景台",
+        "icon": "🌄",
+        "tag": "嘉義阿里山・小笠原山",
+        "phasePrep": "模型預報 93 分（史詩級爆發）｜高雲 62% 低雲 12%",
+        "phasePeak": "實測光學 22 分（陰沉沉寂）",
+        "phasePost": "—",
+        "forecast": "93 分",
+        "verdict": "◽ 不列入統計（模擬預測 / 證據不足）",
+        "reliable": false
+      },
+      {
+        "name": "台南白河・火山碧雲寺",
+        "icon": "⛩️",
+        "tag": "台南白河・碧雲寺",
+        "phasePrep": "模型預報 93 分（史詩級爆發）｜高雲 62% 低雲 12%",
+        "phasePeak": "實測光學 28 分（陰沉沉寂）",
+        "phasePost": "—",
+        "forecast": "93 分",
+        "verdict": "◽ 不列入統計（模擬預測 / 證據不足）",
+        "reliable": false
+      },
+      {
+        "name": "桃園大古山",
+        "icon": "⛰️",
+        "tag": "桃園大古山・盆地俯瞰",
+        "phasePrep": "模型預報 93 分（史詩級爆發）｜高雲 62% 低雲 12%",
+        "phasePeak": "實測光學 15 分（陰沉沉寂）",
+        "phasePost": "—",
+        "forecast": "93 分",
+        "verdict": "◽ 不列入統計（模擬預測 / 證據不足）",
+        "reliable": false
+      },
+      {
+        "name": "台中・高美濕地木棧道",
+        "icon": "🌊",
+        "tag": "台中海線・風車海平面",
+        "phasePrep": "模型預報 93 分（史詩級爆發）｜高雲 62% 低雲 12%",
+        "phasePeak": "實測光學 5 分（陰沉沉寂）",
+        "phasePost": "—",
+        "forecast": "93 分",
+        "verdict": "◽ 不列入統計（模擬預測 / 證據不足）",
+        "reliable": false
+      },
+      {
+        "name": "桃園永安漁港",
+        "icon": "🐟",
+        "tag": "高雄永安・漁港海口",
+        "phasePrep": "模型預報 93 分（史詩級爆發）｜高雲 62% 低雲 12%",
+        "phasePeak": "實測光學 27 分（陰沉沉寂）",
+        "phasePost": "—",
+        "forecast": "93 分",
+        "verdict": "◽ 不列入統計（模擬預測 / 證據不足）",
+        "reliable": false
+      },
       {
         "name": "大稻埕碼頭",
         "icon": "📹",
