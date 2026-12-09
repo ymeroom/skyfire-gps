@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "session": "sunrise",
-  "lockedAt": "2026-12-08T15:45:08.178Z",
+  "lockedAt": "2026-12-09T15:45:05.837Z",
   "skyfire": {
     "score": 5,
     "rating": {
@@ -14,7 +14,7 @@
       "bgGradient": "linear-gradient(135deg, rgba(90,98,117,0.2) 0%, rgba(57,65,80,0.1) 100%)"
     },
     "metrics": {
-      "cloudQualityScore": 27,
+      "cloudQualityScore": 40,
       "lowCloudPenalty": 53,
       "horizonScore": 0,
       "visibilityScore": 3,
@@ -23,14 +23,14 @@
     },
     "diagnostics": [
       {
-        "label": "高空卷雲 (6,000m+)",
-        "status": "fair",
-        "desc": "高雲量僅 16%，上方缺少大面積紅色漫射反光板。"
+        "label": "高空卷雲天幕 (6,000m+)",
+        "status": "optimal",
+        "desc": "高雲量達 56%，呈現完美的天然反射天幕，極利於接收低仰角紅光。"
       },
       {
-        "label": "中空立體高積雲 (2,000-6,000m)",
-        "status": "optimal",
-        "desc": "中雲量達 30%，極易形成如魚鱗、波狀之立體金色燃燒雲紋。"
+        "label": "中空雲層 (2,000-6,000m)",
+        "status": "fair",
+        "desc": "中雲量厚實 (72%)，層次豐富但需留意下方陰影。"
       },
       {
         "label": "遠方東方地平線透光窗",
@@ -40,7 +40,7 @@
       {
         "label": "大氣能見度與通透度",
         "status": "bad",
-        "desc": "能見度受限（3.9 公里），霧霾或水氣可能使天色偏灰白。"
+        "desc": "能見度受限（3.94 公里），霧霾或水氣可能使天色偏灰白。"
       }
     ],
     "photoTips": {
@@ -53,16 +53,16 @@
     }
   },
   "weather": {
-    "time": "2026-12-08T22:00:00.000Z",
-    "timeStr": "2026-12-09T06:00",
-    "cloudHigh": 16,
-    "cloudMid": 30,
+    "time": "2026-12-09T22:00:00.000Z",
+    "timeStr": "2026-12-10T06:00",
+    "cloudHigh": 56,
+    "cloudMid": 72,
     "cloudLow": 100,
     "cloudTotal": 100,
-    "visibility": 3900,
-    "humidity": 93,
-    "precipProb": 16,
-    "temp": 23,
-    "weatherCode": 51
+    "visibility": 3940,
+    "humidity": 95,
+    "precipProb": 96,
+    "temp": 20.1,
+    "weatherCode": 53
   }
 }
