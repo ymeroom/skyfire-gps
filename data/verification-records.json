@@ -19,26 +19,26 @@
     },
     "snapshotUrl": "data/snapshots/2026-12-11-sunrise.jpg",
     "capture": {
-      "width": 1920,
-      "height": 1080,
+      "width": 640,
+      "height": 360,
       "fileName": "2026-12-11-sunrise.jpg",
-      "sha256": "335b373a4dcc3ad0457169a45cd75c8c24bda6534f8edfd67a00be95abe25bf2",
-      "capturedAt": "2026-12-10T22:10:04.573Z",
-      "offsetMinutes": -20,
+      "sha256": "62abbc3b18cf7dc25efed9e083b93d95b8b6c9d79142cae6069f2b4be2d391c3",
+      "capturedAt": "2026-12-11T01:00:24.691Z",
+      "offsetMinutes": 151,
       "kind": "youtube-live-frame",
       "fidelity": "exact",
       "validated": true
     },
     "verification": {
       "status": "verified_completed",
-      "groundTruthScore": 23,
-      "groundTruthBadge": "陰沉沉寂",
-      "groundTruthLevel": "OVERCAST",
-      "errorAbsolute": 18,
-      "verdict": "SLIGHT_DEVIATION",
-      "verdictBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
-      "chromaticPurity": 44.8,
-      "skyCoveragePct": 2.3,
+      "groundTruthScore": 30,
+      "groundTruthBadge": "平淡暮光 (雨天反光判定)",
+      "groundTruthLevel": "FAINT",
+      "errorAbsolute": 25,
+      "verdict": "MISMATCH",
+      "verdictBadge": "⚠️ 出現偏差需校準",
+      "chromaticPurity": 65.9,
+      "skyCoveragePct": 99.7,
       "nightGate": {
         "applied": false,
         "reason": "within twilight window",
@@ -46,13 +46,15 @@
         "windowEnd": "2026-12-10T23:03:44.602000+00:00"
       },
       "rainGate": {
-        "applied": false,
-        "reason": "already at or below rain cap",
+        "applied": true,
+        "reason": "raining at capture time — wet pavement / vehicle-light reflections and low ambient contrast are more likely to read as false warm-color signal than genuine afterglow",
+        "rawScoreBeforeGate": 96,
+        "rawLevelBeforeGate": "EPIC",
         "isRaining": true,
-        "precipitationMm": 0.4,
-        "weatherCode": 51
+        "precipitationMm": 0.9,
+        "weatherCode": 53
       },
-      "verifiedAt": "2026-12-10T22:10:15.912Z",
+      "verifiedAt": "2026-12-11T01:01:37.764Z",
       "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
       "isSimulated": false
     }
