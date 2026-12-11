@@ -4,7 +4,7 @@
     "date": "2026-12-11",
     "session": "sunset",
     "sessionLabel": "傍晚日落",
-    "publishedAt": "2026-12-11T20:09:16.720249",
+    "publishedAt": "2026-12-11T21:00:37.401616",
     "publishTimeLabel": "21:00 定時發布",
     "title": "2026-12-11 傍晚日落實況觀測 vs. 模型預報總結",
     "verificationStatus": "verified",
@@ -15,9 +15,9 @@
       "summary": "4 站鎖定預報平均"
     },
     "groundTruth": {
-      "score": 12,
-      "peakScore": 17,
-      "meanErrorAbsolute": 46,
+      "score": 11,
+      "peakScore": 14,
+      "meanErrorAbsolute": 47,
       "verdict": "MISMATCH",
       "verdictBadge": "⚠️ 出現偏差需校準",
       "color": "#F43F5E",
@@ -96,16 +96,16 @@
         "icon": "📹",
         "tag": "大稻埕碼頭（4K 官方即時影像）",
         "phasePrep": "模型預報 51 分（局部霞光）｜高雲 91% 低雲 26%",
-        "phasePeak": "實測光學 17 分（陰沉沉寂）",
-        "phasePost": "誤差 34 分",
+        "phasePeak": "實測光學 14 分（陰沉沉寂）",
+        "phasePost": "誤差 37 分",
         "forecast": "51 分",
         "verdict": "⚠️ 出現偏差需校準",
         "reliable": true
       }
     ],
     "summaryAnalysis": {
-      "atmosphericReason": "4/7 站取得可信光學實況；實測平均 12 分、峰值 17 分，模型代表預報 58 分。",
-      "modelPerformance": "模型顯著失準（平均誤差 46 分，峰值實測 17 分），已標記進入校準樣本。"
+      "atmosphericReason": "4/7 站取得可信光學實況；實測平均 11 分、峰值 14 分，模型代表預報 58 分。",
+      "modelPerformance": "模型顯著失準（平均誤差 47 分，峰值實測 14 分），已標記進入校準樣本。"
     }
   },
   {
