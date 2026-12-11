@@ -49915,5 +49915,439 @@
       "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV) · 13-station timelapse window peak",
       "isSimulated": false
     }
+  },
+  {
+    "id": "rec-2026-12-12-sunrise-alishan-shengli",
+    "date": "2026-12-12",
+    "session": "sunrise",
+    "provenance": "multi-station-timelapse",
+    "source": "嘉義・阿里山生力農場（13 站縮時 T-20）",
+    "targetTime": "2026-12-11T22:10:42.965000+00:00",
+    "prediction": {
+      "score": 40,
+      "rating": "平淡暮光",
+      "color": "#7B88A8",
+      "highCloud": 0,
+      "midCloud": 27,
+      "lowCloud": 0,
+      "horizonClearance": 15,
+      "visibilityKm": 41.4,
+      "isSimulated": false,
+      "lockedAt": "2026-12-11T15:45:15.164Z"
+    },
+    "snapshotUrl": "data/snapshots/2026-12-12-sunrise-alishan-shengli.jpg",
+    "capture": {
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true,
+      "canonicalOffsetMin": -20,
+      "framesOk": 9,
+      "framesTotal": 9,
+      "ungatedFramesOk": 6,
+      "peakRegionUngatedOk": 4,
+      "sourceFramePath": "data/timelapse/2026-12-12-sunrise/alishan-shengli-t-20.jpg",
+      "capturedAt": "2026-12-11T23:19:06.198Z"
+    },
+    "verification": {
+      "status": "verified_completed",
+      "groundTruthScore": 22,
+      "groundTruthBadge": "陰沉沉寂",
+      "groundTruthLevel": "OVERCAST",
+      "errorAbsolute": 18,
+      "verdict": "SLIGHT_DEVIATION",
+      "verdictBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
+      "chromaticPurity": 28.6,
+      "skyCoveragePct": 8.9,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-11T22:05:59.826000+00:00",
+        "windowEnd": "2026-12-11T23:04:12.724000+00:00"
+      },
+      "rainGate": {
+        "applied": false,
+        "reason": "not raining",
+        "isRaining": false,
+        "precipitationMm": 0,
+        "weatherCode": 0
+      },
+      "reliable": true,
+      "unreliableReason": null,
+      "verifiedAt": "2026-12-11T23:19:06.198Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV) · 13-station timelapse window peak",
+      "isSimulated": false
+    }
+  },
+  {
+    "id": "rec-2026-12-12-sunrise-alishan-xiaoluji",
+    "date": "2026-12-12",
+    "session": "sunrise",
+    "provenance": "multi-station-timelapse",
+    "source": "嘉義・阿里山小笠原山觀景台（13 站縮時 T-20）",
+    "targetTime": "2026-12-11T22:10:42.965000+00:00",
+    "prediction": {
+      "score": 29,
+      "rating": "陰沉沉寂",
+      "color": "#5A6275",
+      "highCloud": 0,
+      "midCloud": 13,
+      "lowCloud": 11,
+      "horizonClearance": 42,
+      "visibilityKm": 2.9,
+      "isSimulated": false,
+      "lockedAt": "2026-12-11T15:45:15.164Z"
+    },
+    "snapshotUrl": "data/snapshots/2026-12-12-sunrise-alishan-xiaoluji.jpg",
+    "capture": {
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true,
+      "canonicalOffsetMin": -20,
+      "framesOk": 9,
+      "framesTotal": 9,
+      "ungatedFramesOk": 6,
+      "peakRegionUngatedOk": 4,
+      "sourceFramePath": "data/timelapse/2026-12-12-sunrise/alishan-xiaoluji-t-20.jpg",
+      "capturedAt": "2026-12-11T23:19:06.198Z"
+    },
+    "verification": {
+      "status": "verified_completed",
+      "groundTruthScore": 5,
+      "groundTruthBadge": "陰沉沉寂",
+      "groundTruthLevel": "OVERCAST",
+      "errorAbsolute": 24,
+      "verdict": "MISMATCH",
+      "verdictBadge": "⚠️ 出現偏差需校準",
+      "chromaticPurity": 0,
+      "skyCoveragePct": 0,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-11T22:05:59.826000+00:00",
+        "windowEnd": "2026-12-11T23:04:12.724000+00:00"
+      },
+      "rainGate": {
+        "applied": false,
+        "reason": "not raining",
+        "isRaining": false,
+        "precipitationMm": 0,
+        "weatherCode": 0
+      },
+      "reliable": true,
+      "unreliableReason": null,
+      "verifiedAt": "2026-12-11T23:19:06.198Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV) · 13-station timelapse window peak",
+      "isSimulated": false
+    }
+  },
+  {
+    "id": "rec-2026-12-12-sunrise-erliao",
+    "date": "2026-12-12",
+    "session": "sunrise",
+    "provenance": "multi-station-timelapse",
+    "source": "台南・左鎮二寮觀日亭（13 站縮時 T-20）",
+    "targetTime": "2026-12-11T22:10:42.965000+00:00",
+    "prediction": {
+      "score": 16,
+      "rating": "陰沉沉寂",
+      "color": "#5A6275",
+      "highCloud": 0,
+      "midCloud": 4,
+      "lowCloud": 9,
+      "horizonClearance": 24,
+      "visibilityKm": 0.9,
+      "isSimulated": false,
+      "lockedAt": "2026-12-11T15:45:15.164Z"
+    },
+    "snapshotUrl": "data/snapshots/2026-12-12-sunrise-erliao.jpg",
+    "capture": {
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true,
+      "canonicalOffsetMin": -20,
+      "framesOk": 9,
+      "framesTotal": 9,
+      "ungatedFramesOk": 6,
+      "peakRegionUngatedOk": 4,
+      "sourceFramePath": "data/timelapse/2026-12-12-sunrise/erliao-t-20.jpg",
+      "capturedAt": "2026-12-11T23:19:06.198Z"
+    },
+    "verification": {
+      "status": "verified_completed",
+      "groundTruthScore": 36,
+      "groundTruthBadge": "平淡暮光",
+      "groundTruthLevel": "FAINT",
+      "errorAbsolute": 20,
+      "verdict": "MISMATCH",
+      "verdictBadge": "⚠️ 出現偏差需校準",
+      "chromaticPurity": 31.7,
+      "skyCoveragePct": 20.3,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-11T22:05:59.826000+00:00",
+        "windowEnd": "2026-12-11T23:04:12.724000+00:00"
+      },
+      "rainGate": {
+        "applied": false,
+        "reason": "not raining",
+        "isRaining": false,
+        "precipitationMm": 0,
+        "weatherCode": 0
+      },
+      "reliable": true,
+      "unreliableReason": null,
+      "verifiedAt": "2026-12-11T23:19:06.198Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV) · 13-station timelapse window peak",
+      "isSimulated": false
+    }
+  },
+  {
+    "id": "rec-2026-12-12-sunrise-gaowangliao",
+    "date": "2026-12-12",
+    "session": "sunrise",
+    "provenance": "multi-station-timelapse",
+    "source": "台中・望高寮（13 站縮時 T-10）",
+    "targetTime": "2026-12-11T22:20:42.965000+00:00",
+    "prediction": {
+      "score": 24,
+      "rating": "陰沉沉寂",
+      "color": "#5A6275",
+      "highCloud": 0,
+      "midCloud": 0,
+      "lowCloud": 14,
+      "horizonClearance": 37,
+      "visibilityKm": 9.4,
+      "isSimulated": false,
+      "lockedAt": "2026-12-11T15:45:15.164Z"
+    },
+    "snapshotUrl": "data/snapshots/2026-12-12-sunrise-gaowangliao.jpg",
+    "capture": {
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true,
+      "canonicalOffsetMin": -10,
+      "framesOk": 9,
+      "framesTotal": 9,
+      "ungatedFramesOk": 6,
+      "peakRegionUngatedOk": 4,
+      "sourceFramePath": "data/timelapse/2026-12-12-sunrise/gaowangliao-t-10.jpg",
+      "capturedAt": "2026-12-11T23:19:06.198Z"
+    },
+    "verification": {
+      "status": "verified_completed",
+      "groundTruthScore": 33,
+      "groundTruthBadge": "平淡暮光",
+      "groundTruthLevel": "FAINT",
+      "errorAbsolute": 9,
+      "verdict": "SLIGHT_DEVIATION",
+      "verdictBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
+      "chromaticPurity": 38.1,
+      "skyCoveragePct": 12.3,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-11T22:05:59.826000+00:00",
+        "windowEnd": "2026-12-11T23:04:12.724000+00:00"
+      },
+      "rainGate": {
+        "applied": false,
+        "reason": "not raining",
+        "isRaining": false,
+        "precipitationMm": 0,
+        "weatherCode": 0
+      },
+      "reliable": true,
+      "unreliableReason": null,
+      "verifiedAt": "2026-12-11T23:19:06.198Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV) · 13-station timelapse window peak",
+      "isSimulated": false
+    }
+  },
+  {
+    "id": "rec-2026-12-12-sunrise-huayuan",
+    "date": "2026-12-12",
+    "session": "sunrise",
+    "provenance": "multi-station-timelapse",
+    "source": "台東・華源曙光觀景台（13 站縮時 T-10）",
+    "targetTime": "2026-12-11T22:20:42.965000+00:00",
+    "prediction": {
+      "score": 33,
+      "rating": "平淡暮光",
+      "color": "#7B88A8",
+      "highCloud": 2,
+      "midCloud": 13,
+      "lowCloud": 21,
+      "horizonClearance": 46,
+      "visibilityKm": 0.6,
+      "isSimulated": false,
+      "lockedAt": "2026-12-11T15:45:15.164Z"
+    },
+    "snapshotUrl": "data/snapshots/2026-12-12-sunrise-huayuan.jpg",
+    "capture": {
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true,
+      "canonicalOffsetMin": -10,
+      "framesOk": 9,
+      "framesTotal": 9,
+      "ungatedFramesOk": 6,
+      "peakRegionUngatedOk": 4,
+      "sourceFramePath": "data/timelapse/2026-12-12-sunrise/huayuan-t-10.jpg",
+      "capturedAt": "2026-12-11T23:19:06.198Z"
+    },
+    "verification": {
+      "status": "verified_completed",
+      "groundTruthScore": 16,
+      "groundTruthBadge": "陰沉沉寂",
+      "groundTruthLevel": "OVERCAST",
+      "errorAbsolute": 17,
+      "verdict": "SLIGHT_DEVIATION",
+      "verdictBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
+      "chromaticPurity": 32.1,
+      "skyCoveragePct": 0.8,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-11T22:05:59.826000+00:00",
+        "windowEnd": "2026-12-11T23:04:12.724000+00:00"
+      },
+      "rainGate": {
+        "applied": false,
+        "reason": "not raining",
+        "isRaining": false,
+        "precipitationMm": 0,
+        "weatherCode": 45
+      },
+      "reliable": true,
+      "unreliableReason": null,
+      "verifiedAt": "2026-12-11T23:19:06.198Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV) · 13-station timelapse window peak",
+      "isSimulated": false
+    }
+  },
+  {
+    "id": "rec-2026-12-12-sunrise-qixingtan",
+    "date": "2026-12-12",
+    "session": "sunrise",
+    "provenance": "multi-station-timelapse",
+    "source": "花蓮・新城七星潭月牙灣（13 站縮時 T-20）",
+    "targetTime": "2026-12-11T22:10:42.965000+00:00",
+    "prediction": {
+      "score": 9,
+      "rating": "陰沉沉寂",
+      "color": "#5A6275",
+      "highCloud": 24,
+      "midCloud": 64,
+      "lowCloud": 60,
+      "horizonClearance": 17,
+      "visibilityKm": 5,
+      "isSimulated": false,
+      "lockedAt": "2026-12-11T15:45:15.164Z"
+    },
+    "snapshotUrl": "data/snapshots/2026-12-12-sunrise-qixingtan.jpg",
+    "capture": {
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true,
+      "canonicalOffsetMin": -20,
+      "framesOk": 9,
+      "framesTotal": 9,
+      "ungatedFramesOk": 6,
+      "peakRegionUngatedOk": 4,
+      "sourceFramePath": "data/timelapse/2026-12-12-sunrise/qixingtan-t-20.jpg",
+      "capturedAt": "2026-12-11T23:19:06.198Z"
+    },
+    "verification": {
+      "status": "verified_completed",
+      "groundTruthScore": 21,
+      "groundTruthBadge": "陰沉沉寂",
+      "groundTruthLevel": "OVERCAST",
+      "errorAbsolute": 12,
+      "verdict": "SLIGHT_DEVIATION",
+      "verdictBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
+      "chromaticPurity": 43,
+      "skyCoveragePct": 0.7,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-11T22:05:59.826000+00:00",
+        "windowEnd": "2026-12-11T23:04:12.724000+00:00"
+      },
+      "rainGate": {
+        "applied": false,
+        "reason": "already at or below rain cap",
+        "isRaining": true,
+        "precipitationMm": 0.6,
+        "weatherCode": 53
+      },
+      "reliable": false,
+      "unreliableReason": "canonical 影格為雨天畫面，濕路面/車燈反光易誤判暖色調",
+      "verifiedAt": "2026-12-11T23:19:06.198Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV) · 13-station timelapse window peak",
+      "isSimulated": false
+    }
+  },
+  {
+    "id": "rec-2026-12-12-sunrise-sanxiantai",
+    "date": "2026-12-12",
+    "session": "sunrise",
+    "provenance": "multi-station-timelapse",
+    "source": "台東・成功三仙台八拱跨海步橋（13 站縮時 T+10）",
+    "targetTime": "2026-12-11T22:40:42.965000+00:00",
+    "prediction": {
+      "score": 36,
+      "rating": "平淡暮光",
+      "color": "#7B88A8",
+      "highCloud": 1,
+      "midCloud": 16,
+      "lowCloud": 25,
+      "horizonClearance": 31,
+      "visibilityKm": 18.4,
+      "isSimulated": false,
+      "lockedAt": "2026-12-11T15:45:15.164Z"
+    },
+    "snapshotUrl": "data/snapshots/2026-12-12-sunrise-sanxiantai.jpg",
+    "capture": {
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true,
+      "canonicalOffsetMin": 10,
+      "framesOk": 9,
+      "framesTotal": 9,
+      "ungatedFramesOk": 6,
+      "peakRegionUngatedOk": 4,
+      "sourceFramePath": "data/timelapse/2026-12-12-sunrise/sanxiantai-t+10.jpg",
+      "capturedAt": "2026-12-11T23:19:06.198Z"
+    },
+    "verification": {
+      "status": "verified_completed",
+      "groundTruthScore": 75,
+      "groundTruthBadge": "壯麗火燒雲",
+      "groundTruthLevel": "GREAT",
+      "errorAbsolute": 39,
+      "verdict": "MISMATCH",
+      "verdictBadge": "⚠️ 出現偏差需校準",
+      "chromaticPurity": 44,
+      "skyCoveragePct": 40,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-11T22:05:59.826000+00:00",
+        "windowEnd": "2026-12-11T23:04:12.724000+00:00"
+      },
+      "rainGate": {
+        "applied": false,
+        "reason": "not raining",
+        "isRaining": false,
+        "precipitationMm": 0,
+        "weatherCode": 3
+      },
+      "reliable": true,
+      "unreliableReason": null,
+      "verifiedAt": "2026-12-11T23:19:06.198Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV) · 13-station timelapse window peak",
+      "isSimulated": false
+    }
   }
 ]
