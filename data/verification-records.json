@@ -1,5 +1,65 @@
 [
   {
+    "id": "rec-2026-12-12-sunrise",
+    "date": "2026-12-12",
+    "session": "sunrise",
+    "targetTime": "2026-12-11T22:30:31.839Z",
+    "source": "象山看台北 101（4K 官方即時影像）",
+    "prediction": {
+      "score": 5,
+      "rating": "陰沉沉寂",
+      "color": "#5A6275",
+      "highCloud": 0,
+      "midCloud": 20,
+      "lowCloud": 96,
+      "horizonClearance": 0,
+      "visibilityKm": 9.1,
+      "isSimulated": false,
+      "lockedAt": "2026-12-11T15:45:08.846Z"
+    },
+    "snapshotUrl": "data/snapshots/2026-12-12-sunrise.jpg",
+    "capture": {
+      "width": 1920,
+      "height": 1080,
+      "fileName": "2026-12-12-sunrise.jpg",
+      "sha256": "9777d8c2b8ce3bba82e08d35cb798dc2720120f199f496e3ed0a334e3bae799d",
+      "capturedAt": "2026-12-11T22:10:05.002Z",
+      "offsetMinutes": -20,
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true
+    },
+    "verification": {
+      "status": "verified_completed",
+      "groundTruthScore": 30,
+      "groundTruthBadge": "平淡暮光 (雨天反光判定)",
+      "groundTruthLevel": "FAINT",
+      "errorAbsolute": 25,
+      "verdict": "MISMATCH",
+      "verdictBadge": "⚠️ 出現偏差需校準",
+      "chromaticPurity": 39.9,
+      "skyCoveragePct": 16.7,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-11T22:05:34.548000+00:00",
+        "windowEnd": "2026-12-11T23:04:23.893000+00:00"
+      },
+      "rainGate": {
+        "applied": true,
+        "reason": "raining at capture time — wet pavement / vehicle-light reflections and low ambient contrast are more likely to read as false warm-color signal than genuine afterglow",
+        "rawScoreBeforeGate": 36,
+        "rawLevelBeforeGate": "FAINT",
+        "isRaining": true,
+        "precipitationMm": 0.1,
+        "weatherCode": 51
+      },
+      "verifiedAt": "2026-12-11T22:10:18.037Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
+      "isSimulated": false
+    }
+  },
+  {
     "id": "rec-2026-12-11-sunset",
     "date": "2026-12-11",
     "session": "sunset",
@@ -5121,64 +5181,6 @@
         "weatherCode": 1
       },
       "verifiedAt": "2026-10-02T13:00:39.736Z",
-      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
-      "isSimulated": false
-    }
-  },
-  {
-    "id": "rec-2026-10-02-sunrise",
-    "date": "2026-10-02",
-    "session": "sunrise",
-    "targetTime": "2026-10-01T21:47:14.793Z",
-    "source": "象山看台北 101（4K 官方即時影像）",
-    "prediction": {
-      "score": 35,
-      "rating": "平淡暮光",
-      "color": "#7B88A8",
-      "highCloud": 0,
-      "midCloud": 2,
-      "lowCloud": 2,
-      "horizonClearance": 83,
-      "visibilityKm": 9,
-      "isSimulated": false,
-      "lockedAt": "2026-10-01T15:45:05.083Z"
-    },
-    "snapshotUrl": "data/snapshots/2026-10-02-sunrise.jpg",
-    "capture": {
-      "width": 640,
-      "height": 360,
-      "fileName": "2026-10-02-sunrise.jpg",
-      "sha256": "0752f5efbbfd4403e89b1daaeabf330335603323a06630ad24013686c47c3eb8",
-      "capturedAt": "2026-10-02T01:00:04.970Z",
-      "offsetMinutes": 193,
-      "kind": "youtube-live-frame",
-      "fidelity": "exact",
-      "validated": true
-    },
-    "verification": {
-      "status": "verified_completed",
-      "groundTruthScore": 18,
-      "groundTruthBadge": "陰沉沉寂",
-      "groundTruthLevel": "OVERCAST",
-      "errorAbsolute": 17,
-      "verdict": "SLIGHT_DEVIATION",
-      "verdictBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
-      "chromaticPurity": 38.7,
-      "skyCoveragePct": 0,
-      "nightGate": {
-        "applied": false,
-        "reason": "within twilight window",
-        "windowStart": "2026-10-01T21:24:25.027000+00:00",
-        "windowEnd": "2026-10-01T22:17:32.064000+00:00"
-      },
-      "rainGate": {
-        "applied": false,
-        "reason": "not raining",
-        "isRaining": false,
-        "precipitationMm": 0,
-        "weatherCode": 0
-      },
-      "verifiedAt": "2026-10-02T01:00:16.042Z",
       "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
       "isSimulated": false
     }
