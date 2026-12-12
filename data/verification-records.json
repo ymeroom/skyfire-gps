@@ -19,26 +19,26 @@
     },
     "snapshotUrl": "data/snapshots/2026-12-12-sunrise.jpg",
     "capture": {
-      "width": 1920,
-      "height": 1080,
+      "width": 640,
+      "height": 360,
       "fileName": "2026-12-12-sunrise.jpg",
-      "sha256": "9777d8c2b8ce3bba82e08d35cb798dc2720120f199f496e3ed0a334e3bae799d",
-      "capturedAt": "2026-12-11T22:10:05.002Z",
-      "offsetMinutes": -20,
+      "sha256": "d301cf9aaf18b90a7b1b004eed676ecf1683ef488cb0310716fc350c83a0046a",
+      "capturedAt": "2026-12-12T01:00:04.720Z",
+      "offsetMinutes": 150,
       "kind": "youtube-live-frame",
       "fidelity": "exact",
       "validated": true
     },
     "verification": {
       "status": "verified_completed",
-      "groundTruthScore": 30,
-      "groundTruthBadge": "平淡暮光 (雨天反光判定)",
-      "groundTruthLevel": "FAINT",
-      "errorAbsolute": 25,
-      "verdict": "MISMATCH",
-      "verdictBadge": "⚠️ 出現偏差需校準",
-      "chromaticPurity": 39.9,
-      "skyCoveragePct": 16.7,
+      "groundTruthScore": 18,
+      "groundTruthBadge": "陰沉沉寂",
+      "groundTruthLevel": "OVERCAST",
+      "errorAbsolute": 13,
+      "verdict": "SLIGHT_DEVIATION",
+      "verdictBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
+      "chromaticPurity": 38.4,
+      "skyCoveragePct": 0,
       "nightGate": {
         "applied": false,
         "reason": "within twilight window",
@@ -46,15 +46,13 @@
         "windowEnd": "2026-12-11T23:04:23.893000+00:00"
       },
       "rainGate": {
-        "applied": true,
-        "reason": "raining at capture time — wet pavement / vehicle-light reflections and low ambient contrast are more likely to read as false warm-color signal than genuine afterglow",
-        "rawScoreBeforeGate": 36,
-        "rawLevelBeforeGate": "FAINT",
+        "applied": false,
+        "reason": "already at or below rain cap",
         "isRaining": true,
         "precipitationMm": 0.1,
         "weatherCode": 51
       },
-      "verifiedAt": "2026-12-11T22:10:18.037Z",
+      "verifiedAt": "2026-12-12T01:00:14.432Z",
       "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
       "isSimulated": false
     }
