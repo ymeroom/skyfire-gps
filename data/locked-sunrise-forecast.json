@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "session": "sunrise",
-  "lockedAt": "2026-12-11T15:45:08.846Z",
+  "lockedAt": "2026-12-12T15:45:04.424Z",
   "skyfire": {
     "score": 5,
     "rating": {
@@ -14,33 +14,33 @@
       "bgGradient": "linear-gradient(135deg, rgba(90,98,117,0.2) 0%, rgba(57,65,80,0.1) 100%)"
     },
     "metrics": {
-      "cloudQualityScore": 12,
-      "lowCloudPenalty": 51,
+      "cloudQualityScore": 11,
+      "lowCloudPenalty": 53,
       "horizonScore": 0,
-      "visibilityScore": 7,
+      "visibilityScore": 0,
       "horizonClearance": 0,
-      "visKm": 9.1
+      "visKm": 0.2
     },
     "diagnostics": [
       {
-        "label": "高空卷雲 (6,000m+)",
-        "status": "low",
-        "desc": "高雲量僅 0%，上方缺少大面積紅色漫射反光板。"
+        "label": "高空卷層雲 (6,000m+)",
+        "status": "fair",
+        "desc": "高雲量偏高 (98%)，漫射面積大但光線穿透度可能稍微受限。"
       },
       {
         "label": "中空雲層 (2,000-6,000m)",
         "status": "low",
-        "desc": "中雲量稀疏 (20%)，雲彩層次感較為單純。"
+        "desc": "中雲量稀疏 (0%)，雲彩層次感較為單純。"
       },
       {
         "label": "遠方東方地平線透光窗",
         "status": "bad",
-        "desc": "低雲遮蔽高達 96%，厚雲層恐阻斷地平線入射光，投下暗灰色陰影。"
+        "desc": "低雲遮蔽高達 100%，厚雲層恐阻斷地平線入射光，投下暗灰色陰影。"
       },
       {
         "label": "大氣能見度與通透度",
         "status": "bad",
-        "desc": "能見度受限（9.12 公里），霧霾或水氣可能使天色偏灰白。"
+        "desc": "能見度受限（0.24 公里），霧霾或水氣可能使天色偏灰白。"
       }
     ],
     "photoTips": {
@@ -53,16 +53,16 @@
     }
   },
   "weather": {
-    "time": "2026-12-11T23:00:00.000Z",
-    "timeStr": "2026-12-12T07:00",
-    "cloudHigh": 0,
-    "cloudMid": 20,
-    "cloudLow": 96,
-    "cloudTotal": 97,
-    "visibility": 9120,
-    "humidity": 90,
-    "precipProb": 14,
-    "temp": 20,
-    "weatherCode": 51
+    "time": "2026-12-12T23:00:00.000Z",
+    "timeStr": "2026-12-13T07:00",
+    "cloudHigh": 98,
+    "cloudMid": 0,
+    "cloudLow": 100,
+    "cloudTotal": 100,
+    "visibility": 240,
+    "humidity": 100,
+    "precipProb": 0,
+    "temp": 18.3,
+    "weatherCode": 45
   }
 }
