@@ -52,7 +52,7 @@
         "precipitationMm": 0.1,
         "weatherCode": 51
       },
-      "verifiedAt": "2026-12-14T09:45:16.083Z",
+      "verifiedAt": "2026-12-14T13:00:13.852Z",
       "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
       "isSimulated": false
     }
