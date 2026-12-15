@@ -22,9 +22,9 @@
       "width": 640,
       "height": 360,
       "fileName": "2026-12-15-sunset.jpg",
-      "sha256": "86ae4e1e5ad95770da5ea0432b7e1e02eb307f7544b73f59ffb13cfd00b4fdd6",
-      "capturedAt": "2026-12-15T09:45:03.596Z",
-      "offsetMinutes": 37,
+      "sha256": "a6c7b347760d18b8681e45656c3bfcbe5998a1684bd6f5469e0a74cca18a1fdc",
+      "capturedAt": "2026-12-15T13:00:07.812Z",
+      "offsetMinutes": 232,
       "kind": "youtube-live-frame",
       "fidelity": "exact",
       "validated": true
@@ -37,7 +37,7 @@
       "errorAbsolute": 10,
       "verdict": "SLIGHT_DEVIATION",
       "verdictBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
-      "chromaticPurity": 31.3,
+      "chromaticPurity": 31.7,
       "skyCoveragePct": 0.1,
       "nightGate": {
         "applied": false,
@@ -52,7 +52,7 @@
         "precipitationMm": 0,
         "weatherCode": 2
       },
-      "verifiedAt": "2026-12-15T09:45:14.161Z",
+      "verifiedAt": "2026-12-15T13:00:28.938Z",
       "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
       "isSimulated": false
     }
