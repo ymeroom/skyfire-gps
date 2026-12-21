@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-21",
   "session": "sunset",
-  "lockedAt": "2026-12-15T07:30:04.943Z",
+  "lockedAt": "2026-12-21T07:30:05.884Z",
   "skyfire": {
     "score": 5,
     "rating": {
@@ -14,12 +14,12 @@
       "bgGradient": "linear-gradient(135deg, rgba(90,98,117,0.2) 0%, rgba(57,65,80,0.1) 100%)"
     },
     "metrics": {
-      "cloudQualityScore": 0,
-      "lowCloudPenalty": 24,
+      "cloudQualityScore": 15,
+      "lowCloudPenalty": 37,
       "horizonScore": 2,
-      "visibilityScore": 14,
-      "horizonClearance": 7,
-      "visKm": 22.1
+      "visibilityScore": 15,
+      "horizonClearance": 6,
+      "visKm": 30.3
     },
     "diagnostics": [
       {
@@ -28,19 +28,19 @@
         "desc": "高雲量僅 0%，上方缺少大面積紅色漫射反光板。"
       },
       {
-        "label": "中空雲層 (2,000-6,000m)",
-        "status": "low",
-        "desc": "中雲量稀疏 (0%)，雲彩層次感較為單純。"
+        "label": "中空立體高積雲 (2,000-6,000m)",
+        "status": "optimal",
+        "desc": "中雲量達 27%，極易形成如魚鱗、波狀之立體金色燃燒雲紋。"
       },
       {
         "label": "遠方西方地平線透光窗",
-        "status": "fair",
-        "desc": "低雲量約 57%，地平線具有部分透光縫隙，呈現局部霞光。"
+        "status": "bad",
+        "desc": "低雲遮蔽高達 69%，厚雲層恐阻斷地平線入射光，投下暗灰色陰影。"
       },
       {
         "label": "大氣能見度與通透度",
         "status": "optimal",
-        "desc": "能見度優異（22.08 公里），大氣清澈通透，晚霞色彩飽和純淨。"
+        "desc": "能見度優異（30.26 公里），大氣清澈通透，晚霞色彩飽和純淨。"
       }
     ],
     "photoTips": {
@@ -53,16 +53,16 @@
     }
   },
   "weather": {
-    "time": "2026-12-15T09:00:00.000Z",
-    "timeStr": "2026-12-15T17:00",
+    "time": "2026-12-21T09:00:00.000Z",
+    "timeStr": "2026-12-21T17:00",
     "cloudHigh": 0,
-    "cloudMid": 0,
-    "cloudLow": 57,
-    "cloudTotal": 57,
-    "visibility": 22080,
-    "humidity": 78,
+    "cloudMid": 27,
+    "cloudLow": 69,
+    "cloudTotal": 74,
+    "visibility": 30260,
+    "humidity": 71,
     "precipProb": 0,
-    "temp": 17.3,
+    "temp": 14.4,
     "weatherCode": 2
   }
 }
