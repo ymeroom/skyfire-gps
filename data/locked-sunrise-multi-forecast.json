@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-23",
   "session": "sunrise",
-  "lockedAt": "2026-12-12T15:45:32.554Z",
+  "lockedAt": "2026-12-22T15:45:10.089Z",
   "stationCount": 7,
   "failures": [],
   "stations": [
@@ -13,67 +13,67 @@
       "category": "sunrise",
       "isSimulated": false,
       "skyfire": {
-        "score": 45,
+        "score": 14,
         "rating": {
-          "level": "FAINT",
-          "badge": "平淡暮光",
-          "icon": "🌤️",
-          "color": "#7B88A8",
-          "secondaryColor": "#A0AEC0",
-          "summary": "雲量偏少或光線受阻，主要為漸層藍調或柔和微光。",
-          "bgGradient": "linear-gradient(135deg, rgba(123,136,168,0.2) 0%, rgba(160,174,192,0.1) 100%)"
+          "level": "OVERCAST",
+          "badge": "陰沉沉寂",
+          "icon": "☁️",
+          "color": "#5A6275",
+          "secondaryColor": "#394150",
+          "summary": "厚重低雲覆蓋天際或有陣雨，天色灰暗難見彩霞。",
+          "bgGradient": "linear-gradient(135deg, rgba(90,98,117,0.2) 0%, rgba(57,65,80,0.1) 100%)"
         },
         "metrics": {
-          "cloudQualityScore": 21,
+          "cloudQualityScore": 5,
           "lowCloudPenalty": 0,
-          "horizonScore": 11,
-          "visibilityScore": 7,
-          "horizonClearance": 36,
-          "visKm": 9.7
+          "horizonScore": 0,
+          "visibilityScore": 3,
+          "horizonClearance": 0,
+          "visKm": 4.2
         },
         "diagnostics": [
           {
-            "label": "高空卷雲天幕 (6,000m+)",
-            "status": "optimal",
-            "desc": "高雲量達 35%，呈現完美的天然反射天幕，極利於接收低仰角紅光。"
+            "label": "高空卷雲 (6,000m+)",
+            "status": "low",
+            "desc": "高雲量僅 0%，上方缺少大面積紅色漫射反光板。"
           },
           {
             "label": "中空雲層 (2,000-6,000m)",
-            "status": "low",
-            "desc": "中雲量稀疏 (0%)，雲彩層次感較為單純。"
+            "status": "fair",
+            "desc": "中雲量厚實 (100%)，層次豐富但需留意下方陰影。"
           },
           {
             "label": "遠方東方地平線透光窗",
             "status": "fair",
-            "desc": "低雲量約 0%，地平線具有部分透光縫隙，呈現局部霞光。"
+            "desc": "低雲量約 5%，地平線具有部分透光縫隙，呈現局部霞光。"
           },
           {
             "label": "大氣能見度與通透度",
             "status": "bad",
-            "desc": "能見度受限（9.72 公里），霧霾或水氣可能使天色偏灰白。"
+            "desc": "能見度受限（4.18 公里），霧霾或水氣可能使天色偏灰白。"
           }
         ],
         "photoTips": {
-          "bestTime": "日出前 20 分鐘至日出刻",
-          "whiteBalance": "建議 6000K - 7000K 增強夕陽色彩飽和度",
-          "filter": "可搭配 CPL 偏光鏡增強雲層對比度",
-          "exposure": "曝光補償 -0.3 EV 至 -0.7 EV",
-          "lens": "標準變焦鏡頭 (24-70mm)，取景聚焦於地平線光芒交會處與地景輪廓",
-          "mobileTip": "建議開啟手機 HDR 模式，並利用三分法將地平線置於下 1/3 處。"
+          "bestTime": "日出前 35-20 分鐘之藍調時段",
+          "whiteBalance": "色溫設為 3800K - 4500K 拍出城市冷冽深藍氛圍",
+          "filter": "長曝減光鏡 (ND64/ND1000) 霧化雲流或車軌",
+          "exposure": "建議使用腳架進行 10-30 秒慢速長曝",
+          "lens": "廣角至中望遠，適合捕捉地景夜景、橋樑車軌與山巒雲海",
+          "mobileTip": "切換至手機「夜景模式 (Night Mode)」，藉由多幀降噪紀錄城市藍調夜景。"
         }
       },
       "weather": {
-        "time": "2026-12-12T23:00:00.000Z",
-        "timeStr": "2026-12-13T07:00",
-        "cloudHigh": 35,
-        "cloudMid": 0,
-        "cloudLow": 0,
-        "cloudTotal": 35,
-        "visibility": 9720,
-        "humidity": 95,
-        "precipProb": 0,
-        "temp": 18.3,
-        "weatherCode": 1
+        "time": "2026-12-22T23:00:00.000Z",
+        "timeStr": "2026-12-23T07:00",
+        "cloudHigh": 0,
+        "cloudMid": 100,
+        "cloudLow": 5,
+        "cloudTotal": 100,
+        "visibility": 4180,
+        "humidity": 91,
+        "precipProb": 14,
+        "temp": 14.9,
+        "weatherCode": 3
       }
     },
     {
@@ -84,7 +84,7 @@
       "category": "sunrise",
       "isSimulated": false,
       "skyfire": {
-        "score": 19,
+        "score": 11,
         "rating": {
           "level": "OVERCAST",
           "badge": "陰沉沉寂",
@@ -95,33 +95,33 @@
           "bgGradient": "linear-gradient(135deg, rgba(90,98,117,0.2) 0%, rgba(57,65,80,0.1) 100%)"
         },
         "metrics": {
-          "cloudQualityScore": 4,
-          "lowCloudPenalty": 2,
-          "horizonScore": 11,
-          "visibilityScore": 1,
-          "horizonClearance": 35,
-          "visKm": 0.8
+          "cloudQualityScore": 6,
+          "lowCloudPenalty": 0,
+          "horizonScore": 0,
+          "visibilityScore": 7,
+          "horizonClearance": 1,
+          "visKm": 10.1
         },
         "diagnostics": [
           {
             "label": "高空卷雲 (6,000m+)",
             "status": "low",
-            "desc": "高雲量僅 6%，上方缺少大面積紅色漫射反光板。"
+            "desc": "高雲量僅 2%，上方缺少大面積紅色漫射反光板。"
           },
           {
             "label": "中空雲層 (2,000-6,000m)",
-            "status": "low",
-            "desc": "中雲量稀疏 (0%)，雲彩層次感較為單純。"
+            "status": "fair",
+            "desc": "中雲量厚實 (100%)，層次豐富但需留意下方陰影。"
           },
           {
             "label": "遠方東方地平線透光窗",
             "status": "fair",
-            "desc": "低雲量約 25%，地平線具有部分透光縫隙，呈現局部霞光。"
+            "desc": "低雲量約 6%，地平線具有部分透光縫隙，呈現局部霞光。"
           },
           {
             "label": "大氣能見度與通透度",
-            "status": "bad",
-            "desc": "能見度受限（0.76 公里），霧霾或水氣可能使天色偏灰白。"
+            "status": "fair",
+            "desc": "能見度正常（10.12 公里），色彩呈現良好。"
           }
         ],
         "photoTips": {
@@ -134,17 +134,17 @@
         }
       },
       "weather": {
-        "time": "2026-12-12T23:00:00.000Z",
-        "timeStr": "2026-12-13T07:00",
-        "cloudHigh": 6,
-        "cloudMid": 0,
-        "cloudLow": 25,
-        "cloudTotal": 30,
-        "visibility": 760,
-        "humidity": 83,
-        "precipProb": 0,
-        "temp": 11.4,
-        "weatherCode": 45
+        "time": "2026-12-22T23:00:00.000Z",
+        "timeStr": "2026-12-23T07:00",
+        "cloudHigh": 2,
+        "cloudMid": 100,
+        "cloudLow": 6,
+        "cloudTotal": 100,
+        "visibility": 10120,
+        "humidity": 75,
+        "precipProb": 38,
+        "temp": 14.4,
+        "weatherCode": 51
       }
     },
     {
@@ -155,7 +155,7 @@
       "category": "both",
       "isSimulated": false,
       "skyfire": {
-        "score": 29,
+        "score": 5,
         "rating": {
           "level": "OVERCAST",
           "badge": "陰沉沉寂",
@@ -166,33 +166,33 @@
           "bgGradient": "linear-gradient(135deg, rgba(90,98,117,0.2) 0%, rgba(57,65,80,0.1) 100%)"
         },
         "metrics": {
-          "cloudQualityScore": 4,
-          "lowCloudPenalty": 0,
-          "horizonScore": 18,
-          "visibilityScore": 1,
-          "horizonClearance": 61,
-          "visKm": 0.9
+          "cloudQualityScore": 19,
+          "lowCloudPenalty": 53,
+          "horizonScore": 0,
+          "visibilityScore": 10,
+          "horizonClearance": 0,
+          "visKm": 13.5
         },
         "diagnostics": [
           {
             "label": "高空卷雲 (6,000m+)",
             "status": "low",
-            "desc": "高雲量僅 5%，上方缺少大面積紅色漫射反光板。"
+            "desc": "高雲量僅 2%，上方缺少大面積紅色漫射反光板。"
           },
           {
             "label": "中空雲層 (2,000-6,000m)",
-            "status": "low",
-            "desc": "中雲量稀疏 (0%)，雲彩層次感較為單純。"
+            "status": "fair",
+            "desc": "中雲量厚實 (70%)，層次豐富但需留意下方陰影。"
           },
           {
             "label": "遠方東方地平線透光窗",
-            "status": "fair",
-            "desc": "低雲量約 14%，地平線具有部分透光縫隙，呈現局部霞光。"
+            "status": "bad",
+            "desc": "低雲遮蔽高達 100%，厚雲層恐阻斷地平線入射光，投下暗灰色陰影。"
           },
           {
             "label": "大氣能見度與通透度",
-            "status": "bad",
-            "desc": "能見度受限（0.94 公里），霧霾或水氣可能使天色偏灰白。"
+            "status": "fair",
+            "desc": "能見度正常（13.5 公里），色彩呈現良好。"
           }
         ],
         "photoTips": {
@@ -205,17 +205,17 @@
         }
       },
       "weather": {
-        "time": "2026-12-12T23:00:00.000Z",
-        "timeStr": "2026-12-13T07:00",
-        "cloudHigh": 5,
-        "cloudMid": 0,
-        "cloudLow": 14,
-        "cloudTotal": 18,
-        "visibility": 940,
-        "humidity": 95,
-        "precipProb": 0,
-        "temp": 6.6,
-        "weatherCode": 45
+        "time": "2026-12-22T23:00:00.000Z",
+        "timeStr": "2026-12-23T07:00",
+        "cloudHigh": 2,
+        "cloudMid": 70,
+        "cloudLow": 100,
+        "cloudTotal": 100,
+        "visibility": 13500,
+        "humidity": 93,
+        "precipProb": 21,
+        "temp": 8.6,
+        "weatherCode": 51
       }
     },
     {
@@ -226,7 +226,7 @@
       "category": "sunrise",
       "isSimulated": false,
       "skyfire": {
-        "score": 35,
+        "score": 41,
         "rating": {
           "level": "FAINT",
           "badge": "平淡暮光",
@@ -237,33 +237,33 @@
           "bgGradient": "linear-gradient(135deg, rgba(123,136,168,0.2) 0%, rgba(160,174,192,0.1) 100%)"
         },
         "metrics": {
-          "cloudQualityScore": 1,
+          "cloudQualityScore": 39,
           "lowCloudPenalty": 0,
-          "horizonScore": 15,
-          "visibilityScore": 12,
-          "horizonClearance": 51,
-          "visKm": 16.8
+          "horizonScore": 0,
+          "visibilityScore": 5,
+          "horizonClearance": 0,
+          "visKm": 7.3
         },
         "diagnostics": [
           {
-            "label": "高空卷雲 (6,000m+)",
-            "status": "low",
-            "desc": "高雲量僅 2%，上方缺少大面積紅色漫射反光板。"
+            "label": "高空卷雲天幕 (6,000m+)",
+            "status": "optimal",
+            "desc": "高雲量達 39%，呈現完美的天然反射天幕，極利於接收低仰角紅光。"
           },
           {
             "label": "中空雲層 (2,000-6,000m)",
-            "status": "low",
-            "desc": "中雲量稀疏 (0%)，雲彩層次感較為單純。"
+            "status": "fair",
+            "desc": "中雲量厚實 (64%)，層次豐富但需留意下方陰影。"
           },
           {
             "label": "遠方東方地平線透光窗",
             "status": "fair",
-            "desc": "低雲量約 1%，地平線具有部分透光縫隙，呈現局部霞光。"
+            "desc": "低雲量約 0%，地平線具有部分透光縫隙，呈現局部霞光。"
           },
           {
             "label": "大氣能見度與通透度",
-            "status": "fair",
-            "desc": "能見度正常（16.82 公里），色彩呈現良好。"
+            "status": "bad",
+            "desc": "能見度受限（7.26 公里），霧霾或水氣可能使天色偏灰白。"
           }
         ],
         "photoTips": {
@@ -276,17 +276,17 @@
         }
       },
       "weather": {
-        "time": "2026-12-12T23:00:00.000Z",
-        "timeStr": "2026-12-13T07:00",
-        "cloudHigh": 2,
-        "cloudMid": 0,
-        "cloudLow": 1,
-        "cloudTotal": 2,
-        "visibility": 16820,
-        "humidity": 82,
-        "precipProb": 0,
-        "temp": 20,
-        "weatherCode": 0
+        "time": "2026-12-22T23:00:00.000Z",
+        "timeStr": "2026-12-23T07:00",
+        "cloudHigh": 39,
+        "cloudMid": 64,
+        "cloudLow": 0,
+        "cloudTotal": 78,
+        "visibility": 7260,
+        "humidity": 88,
+        "precipProb": 34,
+        "temp": 17.9,
+        "weatherCode": 51
       }
     },
     {
@@ -297,7 +297,7 @@
       "category": "sunrise",
       "isSimulated": false,
       "skyfire": {
-        "score": 8,
+        "score": 5,
         "rating": {
           "level": "OVERCAST",
           "badge": "陰沉沉寂",
@@ -308,33 +308,33 @@
           "bgGradient": "linear-gradient(135deg, rgba(90,98,117,0.2) 0%, rgba(57,65,80,0.1) 100%)"
         },
         "metrics": {
-          "cloudQualityScore": 26,
-          "lowCloudPenalty": 30,
-          "horizonScore": 2,
-          "visibilityScore": 0,
-          "horizonClearance": 5,
-          "visKm": 0.3
+          "cloudQualityScore": 5,
+          "lowCloudPenalty": 53,
+          "horizonScore": 0,
+          "visibilityScore": 4,
+          "horizonClearance": 0,
+          "visKm": 5.2
         },
         "diagnostics": [
           {
-            "label": "高空卷層雲 (6,000m+)",
-            "status": "fair",
-            "desc": "高雲量偏高 (78%)，漫射面積大但光線穿透度可能稍微受限。"
+            "label": "高空卷雲 (6,000m+)",
+            "status": "low",
+            "desc": "高雲量僅 0%，上方缺少大面積紅色漫射反光板。"
           },
           {
             "label": "中空雲層 (2,000-6,000m)",
-            "status": "low",
-            "desc": "中雲量稀疏 (5%)，雲彩層次感較為單純。"
+            "status": "fair",
+            "desc": "中雲量厚實 (100%)，層次豐富但需留意下方陰影。"
           },
           {
             "label": "遠方東方地平線透光窗",
             "status": "bad",
-            "desc": "低雲遮蔽高達 65%，厚雲層恐阻斷地平線入射光，投下暗灰色陰影。"
+            "desc": "低雲遮蔽高達 100%，厚雲層恐阻斷地平線入射光，投下暗灰色陰影。"
           },
           {
             "label": "大氣能見度與通透度",
             "status": "bad",
-            "desc": "能見度受限（0.3 公里），霧霾或水氣可能使天色偏灰白。"
+            "desc": "能見度受限（5.2 公里），霧霾或水氣可能使天色偏灰白。"
           }
         ],
         "photoTips": {
@@ -347,17 +347,17 @@
         }
       },
       "weather": {
-        "time": "2026-12-12T22:00:00.000Z",
-        "timeStr": "2026-12-13T06:00",
-        "cloudHigh": 78,
-        "cloudMid": 5,
-        "cloudLow": 65,
-        "cloudTotal": 92,
-        "visibility": 300,
-        "humidity": 79,
-        "precipProb": 0,
-        "temp": 20.2,
-        "weatherCode": 45
+        "time": "2026-12-22T23:00:00.000Z",
+        "timeStr": "2026-12-23T07:00",
+        "cloudHigh": 0,
+        "cloudMid": 100,
+        "cloudLow": 100,
+        "cloudTotal": 100,
+        "visibility": 5200,
+        "humidity": 95,
+        "precipProb": 56,
+        "temp": 19.7,
+        "weatherCode": 53
       }
     },
     {
@@ -368,44 +368,44 @@
       "category": "sunrise",
       "isSimulated": false,
       "skyfire": {
-        "score": 35,
+        "score": 25,
         "rating": {
-          "level": "FAINT",
-          "badge": "平淡暮光",
-          "icon": "🌤️",
-          "color": "#7B88A8",
-          "secondaryColor": "#A0AEC0",
-          "summary": "雲量偏少或光線受阻，主要為漸層藍調或柔和微光。",
-          "bgGradient": "linear-gradient(135deg, rgba(123,136,168,0.2) 0%, rgba(160,174,192,0.1) 100%)"
+          "level": "OVERCAST",
+          "badge": "陰沉沉寂",
+          "icon": "☁️",
+          "color": "#5A6275",
+          "secondaryColor": "#394150",
+          "summary": "厚重低雲覆蓋天際或有陣雨，天色灰暗難見彩霞。",
+          "bgGradient": "linear-gradient(135deg, rgba(90,98,117,0.2) 0%, rgba(57,65,80,0.1) 100%)"
         },
         "metrics": {
-          "cloudQualityScore": 5,
+          "cloudQualityScore": 21,
           "lowCloudPenalty": 0,
-          "horizonScore": 12,
-          "visibilityScore": 15,
-          "horizonClearance": 40,
-          "visKm": 27.8
+          "horizonScore": 0,
+          "visibilityScore": 6,
+          "horizonClearance": 1,
+          "visKm": 8.6
         },
         "diagnostics": [
           {
             "label": "高空卷雲 (6,000m+)",
-            "status": "low",
-            "desc": "高雲量僅 3%，上方缺少大面積紅色漫射反光板。"
+            "status": "fair",
+            "desc": "高雲量僅 23%，上方缺少大面積紅色漫射反光板。"
           },
           {
             "label": "中空雲層 (2,000-6,000m)",
-            "status": "low",
-            "desc": "中雲量稀疏 (5%)，雲彩層次感較為單純。"
+            "status": "fair",
+            "desc": "中雲量厚實 (100%)，層次豐富但需留意下方陰影。"
           },
           {
             "label": "遠方東方地平線透光窗",
             "status": "fair",
-            "desc": "低雲量約 6%，地平線具有部分透光縫隙，呈現局部霞光。"
+            "desc": "低雲量約 5%，地平線具有部分透光縫隙，呈現局部霞光。"
           },
           {
             "label": "大氣能見度與通透度",
-            "status": "optimal",
-            "desc": "能見度優異（27.8 公里），大氣清澈通透，晚霞色彩飽和純淨。"
+            "status": "bad",
+            "desc": "能見度受限（8.58 公里），霧霾或水氣可能使天色偏灰白。"
           }
         ],
         "photoTips": {
@@ -418,17 +418,17 @@
         }
       },
       "weather": {
-        "time": "2026-12-12T22:00:00.000Z",
-        "timeStr": "2026-12-13T06:00",
-        "cloudHigh": 3,
-        "cloudMid": 5,
-        "cloudLow": 6,
-        "cloudTotal": 12,
-        "visibility": 27800,
-        "humidity": 89,
-        "precipProb": 0,
-        "temp": 21.3,
-        "weatherCode": 0
+        "time": "2026-12-22T23:00:00.000Z",
+        "timeStr": "2026-12-23T07:00",
+        "cloudHigh": 23,
+        "cloudMid": 100,
+        "cloudLow": 5,
+        "cloudTotal": 100,
+        "visibility": 8580,
+        "humidity": 88,
+        "precipProb": 34,
+        "temp": 19.1,
+        "weatherCode": 3
       }
     },
     {
@@ -439,44 +439,44 @@
       "category": "sunrise",
       "isSimulated": false,
       "skyfire": {
-        "score": 34,
+        "score": 20,
         "rating": {
-          "level": "FAINT",
-          "badge": "平淡暮光",
-          "icon": "🌤️",
-          "color": "#7B88A8",
-          "secondaryColor": "#A0AEC0",
-          "summary": "雲量偏少或光線受阻，主要為漸層藍調或柔和微光。",
-          "bgGradient": "linear-gradient(135deg, rgba(123,136,168,0.2) 0%, rgba(160,174,192,0.1) 100%)"
+          "level": "OVERCAST",
+          "badge": "陰沉沉寂",
+          "icon": "☁️",
+          "color": "#5A6275",
+          "secondaryColor": "#394150",
+          "summary": "厚重低雲覆蓋天際或有陣雨，天色灰暗難見彩霞。",
+          "bgGradient": "linear-gradient(135deg, rgba(90,98,117,0.2) 0%, rgba(57,65,80,0.1) 100%)"
         },
         "metrics": {
-          "cloudQualityScore": 8,
-          "lowCloudPenalty": 7,
-          "horizonScore": 15,
+          "cloudQualityScore": 14,
+          "lowCloudPenalty": 0,
+          "horizonScore": 0,
           "visibilityScore": 9,
-          "horizonClearance": 50,
-          "visKm": 11.7
+          "horizonClearance": 0,
+          "visKm": 11.9
         },
         "diagnostics": [
           {
             "label": "高空卷雲 (6,000m+)",
             "status": "low",
-            "desc": "高雲量僅 1%，上方缺少大面積紅色漫射反光板。"
+            "desc": "高雲量僅 13%，上方缺少大面積紅色漫射反光板。"
           },
           {
             "label": "中空雲層 (2,000-6,000m)",
-            "status": "low",
-            "desc": "中雲量稀疏 (12%)，雲彩層次感較為單純。"
+            "status": "fair",
+            "desc": "中雲量厚實 (98%)，層次豐富但需留意下方陰影。"
           },
           {
             "label": "遠方東方地平線透光窗",
             "status": "fair",
-            "desc": "低雲量約 39%，地平線具有部分透光縫隙，呈現局部霞光。"
+            "desc": "低雲量約 5%，地平線具有部分透光縫隙，呈現局部霞光。"
           },
           {
             "label": "大氣能見度與通透度",
             "status": "fair",
-            "desc": "能見度正常（11.72 公里），色彩呈現良好。"
+            "desc": "能見度正常（11.92 公里），色彩呈現良好。"
           }
         ],
         "photoTips": {
@@ -489,17 +489,17 @@
         }
       },
       "weather": {
-        "time": "2026-12-12T22:00:00.000Z",
-        "timeStr": "2026-12-13T06:00",
-        "cloudHigh": 1,
-        "cloudMid": 12,
-        "cloudLow": 39,
-        "cloudTotal": 46,
-        "visibility": 11720,
-        "humidity": 55,
-        "precipProb": 0,
-        "temp": 22.5,
-        "weatherCode": 1
+        "time": "2026-12-22T23:00:00.000Z",
+        "timeStr": "2026-12-23T07:00",
+        "cloudHigh": 13,
+        "cloudMid": 98,
+        "cloudLow": 5,
+        "cloudTotal": 98,
+        "visibility": 11920,
+        "humidity": 88,
+        "precipProb": 48,
+        "temp": 19.4,
+        "weatherCode": 51
       }
     }
   ]
