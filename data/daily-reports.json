@@ -4,7 +4,7 @@
     "date": "2026-12-22",
     "session": "sunset",
     "sessionLabel": "傍晚日落",
-    "publishedAt": "2026-12-22T17:45:16.032675",
+    "publishedAt": "2026-12-22T21:00:18.322173",
     "publishTimeLabel": "21:00 定時發布",
     "title": "2026-12-22 傍晚日落實況觀測 vs. 模型預報總結",
     "verificationStatus": "insufficient",
@@ -15,9 +15,9 @@
       "summary": "1 站鎖定預報平均"
     },
     "groundTruth": {
-      "score": 14,
-      "peakScore": 14,
-      "meanErrorAbsolute": 46,
+      "score": 13,
+      "peakScore": 13,
+      "meanErrorAbsolute": 47,
       "verdict": "UNVERIFIED",
       "verdictBadge": "❔ 有效樣本不足，不評模型",
       "color": "#94A3B8",
@@ -30,8 +30,8 @@
         "icon": "📹",
         "tag": "大稻埕碼頭（4K 官方即時影像）",
         "phasePrep": "模型預報 60 分（局部霞光）｜高雲 0% 低雲 9%",
-        "phasePeak": "實測光學 14 分（陰沉沉寂）",
-        "phasePost": "誤差 46 分",
+        "phasePeak": "實測光學 13 分（陰沉沉寂）",
+        "phasePost": "誤差 47 分",
         "forecast": "60 分",
         "verdict": "⚠️ 出現偏差需校準",
         "reliable": true
