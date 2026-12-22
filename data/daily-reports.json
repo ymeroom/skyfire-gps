@@ -1,5 +1,36 @@
 [
   {
+    "id": "report-2026-12-22-sunrise",
+    "date": "2026-12-22",
+    "session": "sunrise",
+    "sessionLabel": "清晨日出",
+    "publishedAt": "2026-12-22T08:29:55.058405",
+    "publishTimeLabel": "09:00 定時發布",
+    "title": "2026-12-22 清晨日出實況觀測 vs. 模型預報總結",
+    "verificationStatus": "unavailable",
+    "prediction": {
+      "score": 29,
+      "rating": "陰沉沉寂",
+      "color": "#5A6275",
+      "summary": "locked-sunrise 鎖定分數（無可信站點紀錄）"
+    },
+    "groundTruth": {
+      "score": null,
+      "peakScore": null,
+      "meanErrorAbsolute": null,
+      "verdict": "UNVERIFIED",
+      "verdictBadge": "❔ 有效樣本不足，不評模型",
+      "color": "#94A3B8",
+      "stationsVerified": 0,
+      "stationsTotal": 0
+    },
+    "stations": [],
+    "summaryAnalysis": {
+      "atmosphericReason": "本時段僅 0 站取得可信光學實況（測站影格擷取失敗，排程延遲超出擷取窗）。",
+      "modelPerformance": "有效樣本不足，本報告不對模型表現下定論。"
+    }
+  },
+  {
     "id": "report-2026-12-21-sunset",
     "date": "2026-12-21",
     "session": "sunset",
