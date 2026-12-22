@@ -1,5 +1,39 @@
 [
   {
+    "id": "rec-2026-12-23-sunrise",
+    "date": "2026-12-23",
+    "session": "sunrise",
+    "targetTime": "2026-12-22T22:36:32.831Z",
+    "source": "象山看台北 101（4K 官方即時影像）",
+    "prediction": {
+      "score": 55,
+      "rating": "局部霞光",
+      "color": "#E5A50A",
+      "highCloud": 2,
+      "midCloud": 44,
+      "lowCloud": 5,
+      "horizonClearance": 32,
+      "visibilityKm": 27.5,
+      "isSimulated": false,
+      "lockedAt": "2026-12-22T15:45:04.797Z"
+    },
+    "snapshotUrl": null,
+    "capture": {
+      "kind": null,
+      "fidelity": "none",
+      "validated": false,
+      "capturedAt": "2026-12-22T22:10:04.972Z",
+      "offsetMinutes": -26,
+      "error": "spawnSync ffmpeg ETIMEDOUT"
+    },
+    "verification": {
+      "status": "capture_unavailable",
+      "groundTruthScore": null,
+      "errorAbsolute": null,
+      "isSimulated": false
+    }
+  },
+  {
     "id": "rec-2026-12-22-sunset",
     "date": "2026-12-22",
     "session": "sunset",
@@ -5144,40 +5178,6 @@
       },
       "verifiedAt": "2026-10-07T13:00:26.816Z",
       "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
-      "isSimulated": false
-    }
-  },
-  {
-    "id": "rec-2026-10-07-sunrise",
-    "date": "2026-10-07",
-    "session": "sunrise",
-    "targetTime": "2026-10-06T21:49:17.188Z",
-    "source": "象山看台北 101（4K 官方即時影像）",
-    "prediction": {
-      "score": 37,
-      "rating": "平淡暮光",
-      "color": "#7B88A8",
-      "highCloud": 0,
-      "midCloud": 14,
-      "lowCloud": 16,
-      "horizonClearance": 12,
-      "visibilityKm": 28.2,
-      "isSimulated": false,
-      "lockedAt": "2026-10-06T15:45:06.538Z"
-    },
-    "snapshotUrl": null,
-    "capture": {
-      "kind": null,
-      "fidelity": "none",
-      "validated": false,
-      "capturedAt": "2026-10-07T01:06:46.234Z",
-      "offsetMinutes": 197,
-      "error": "DVR rewind of 197 min failed (segment sq=3625916 reclaimed by CDN); live-edge frame would not show the event"
-    },
-    "verification": {
-      "status": "capture_unavailable",
-      "groundTruthScore": null,
-      "errorAbsolute": null,
       "isSimulated": false
     }
   }
