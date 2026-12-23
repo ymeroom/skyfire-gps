@@ -17,19 +17,43 @@
       "isSimulated": false,
       "lockedAt": "2026-12-22T15:45:04.797Z"
     },
-    "snapshotUrl": null,
+    "snapshotUrl": "data/snapshots/2026-12-23-sunrise.jpg",
     "capture": {
-      "kind": null,
-      "fidelity": "none",
-      "validated": false,
-      "capturedAt": "2026-12-22T22:10:04.972Z",
-      "offsetMinutes": -26,
-      "error": "spawnSync ffmpeg ETIMEDOUT"
+      "width": 640,
+      "height": 360,
+      "fileName": "2026-12-23-sunrise.jpg",
+      "sha256": "a8715315bc78ecd069b205b741ad57a98dc264c74e663f12c08a425d61f7b56b",
+      "capturedAt": "2026-12-23T01:00:05.277Z",
+      "offsetMinutes": 144,
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true
     },
     "verification": {
-      "status": "capture_unavailable",
-      "groundTruthScore": null,
-      "errorAbsolute": null,
+      "status": "verified_completed",
+      "groundTruthScore": 19,
+      "groundTruthBadge": "陰沉沉寂",
+      "groundTruthLevel": "OVERCAST",
+      "errorAbsolute": 36,
+      "verdict": "MISMATCH",
+      "verdictBadge": "⚠️ 出現偏差需校準",
+      "chromaticPurity": 40.6,
+      "skyCoveragePct": 0,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-22T22:11:30.696000+00:00",
+        "windowEnd": "2026-12-22T23:10:32.645000+00:00"
+      },
+      "rainGate": {
+        "applied": false,
+        "reason": "not raining",
+        "isRaining": false,
+        "precipitationMm": 0,
+        "weatherCode": 3
+      },
+      "verifiedAt": "2026-12-23T01:00:24.984Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
       "isSimulated": false
     }
   },
