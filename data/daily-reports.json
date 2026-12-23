@@ -4,7 +4,7 @@
     "date": "2026-12-23",
     "session": "sunset",
     "sessionLabel": "傍晚日落",
-    "publishedAt": "2026-12-23T18:03:49.721640",
+    "publishedAt": "2026-12-23T21:00:15.133466",
     "publishTimeLabel": "21:00 定時發布",
     "title": "2026-12-23 傍晚日落實況觀測 vs. 模型預報總結",
     "verificationStatus": "verified",
@@ -15,7 +15,7 @@
       "summary": "5 站鎖定預報平均"
     },
     "groundTruth": {
-      "score": 63,
+      "score": 64,
       "peakScore": 90,
       "meanErrorAbsolute": 32,
       "verdict": "MISMATCH",
@@ -96,15 +96,15 @@
         "icon": "📹",
         "tag": "大稻埕碼頭（4K 官方即時影像）",
         "phasePrep": "模型預報 71 分（壯麗火燒雲）｜高雲 0% 低雲 0%",
-        "phasePeak": "實測光學 14 分（陰沉沉寂）",
-        "phasePost": "誤差 57 分",
+        "phasePeak": "實測光學 15 分（陰沉沉寂）",
+        "phasePost": "誤差 56 分",
         "forecast": "71 分",
         "verdict": "⚠️ 出現偏差需校準",
         "reliable": true
       }
     ],
     "summaryAnalysis": {
-      "atmosphericReason": "5/7 站取得可信光學實況；實測平均 63 分、峰值 90 分，模型代表預報 58 分。",
+      "atmosphericReason": "5/7 站取得可信光學實況；實測平均 64 分、峰值 90 分，模型代表預報 58 分。",
       "modelPerformance": "模型顯著失準（平均誤差 32 分，峰值實測 90 分），已標記進入校準樣本。"
     }
   },
