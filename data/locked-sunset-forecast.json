@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "session": "sunset",
-  "lockedAt": "2026-12-22T07:30:04.818Z",
+  "lockedAt": "2026-12-23T07:30:04.525Z",
   "skyfire": {
-    "score": 60,
+    "score": 71,
     "rating": {
-      "level": "MODERATE",
-      "badge": "局部霞光",
-      "icon": "⛅",
-      "color": "#E5A50A",
-      "secondaryColor": "#3A86FF",
-      "summary": "局部泛紅・唯美溫潤。地平線或天際線邊緣可見金橘色光芒。",
-      "bgGradient": "linear-gradient(135deg, rgba(229,165,10,0.25) 0%, rgba(58,134,255,0.15) 100%)"
+      "level": "GREAT",
+      "badge": "壯麗火燒雲",
+      "icon": "🔥",
+      "color": "#FF6B00",
+      "secondaryColor": "#FFB800",
+      "summary": "雲層立體・霞光萬道！高中雲層層次豐富，強烈建議攜帶相機出景。",
+      "bgGradient": "linear-gradient(135deg, rgba(255,107,0,0.3) 0%, rgba(255,184,0,0.2) 100%)"
     },
     "metrics": {
-      "cloudQualityScore": 18,
+      "cloudQualityScore": 16,
       "lowCloudPenalty": 0,
-      "horizonScore": 18,
-      "visibilityScore": 14,
-      "horizonClearance": 61,
-      "visKm": 22.4
+      "horizonScore": 30,
+      "visibilityScore": 15,
+      "horizonClearance": 100,
+      "visKm": 30.2
     },
     "diagnostics": [
       {
@@ -30,39 +30,39 @@
       {
         "label": "中空立體高積雲 (2,000-6,000m)",
         "status": "optimal",
-        "desc": "中雲量達 48%，極易形成如魚鱗、波狀之立體金色燃燒雲紋。"
+        "desc": "中雲量達 31%，極易形成如魚鱗、波狀之立體金色燃燒雲紋。"
       },
       {
         "label": "遠方西方地平線透光窗",
-        "status": "fair",
-        "desc": "低雲量約 9%，地平線具有部分透光縫隙，呈現局部霞光。"
+        "status": "optimal",
+        "desc": "低雲遮蔽極低 (0%)，透光窗達 100%，陽光無阻直射雲底！"
       },
       {
         "label": "大氣能見度與通透度",
         "status": "optimal",
-        "desc": "能見度優異（22.38 公里），大氣清澈通透，晚霞色彩飽和純淨。"
+        "desc": "能見度優異（30.24 公里），大氣清澈通透，晚霞色彩飽和純淨。"
       }
     ],
     "photoTips": {
-      "bestTime": "日落當刻至日落後 15 分鐘",
-      "whiteBalance": "建議 6000K - 7000K 增強夕陽色彩飽和度",
-      "filter": "可搭配 CPL 偏光鏡增強雲層對比度",
-      "exposure": "曝光補償 -0.3 EV 至 -0.7 EV",
-      "lens": "標準變焦鏡頭 (24-70mm)，取景聚焦於地平線光芒交會處與地景輪廓",
-      "mobileTip": "建議開啟手機 HDR 模式，並利用三分法將地平線置於下 1/3 處。"
+      "bestTime": "日落前 15 分 至 日落後 25 分 (反火燒巔峰)",
+      "whiteBalance": "色溫手動設為 5600K - 6500K 或「陰影/陰天模式」(強調濃郁暖金色調)",
+      "filter": "建議搭配 0.9 (3-Stop) 軟式漸變減光鏡 (Soft GND) 平衡天空與地景光比",
+      "exposure": "建議曝光補償 -0.7 EV 至 -1.0 EV，避免天空高光橘紅區域溢出過曝",
+      "lens": "超廣角 (16-24mm) 捕捉全天漫天火燒，中焦段 (50-85mm) 特寫局部高積雲波紋",
+      "mobileTip": "手機拍攝請長按對焦在亮部雲彩並「向下拉低曝光小太陽」以獲得最濃郁飽和色彩。"
     }
   },
   "weather": {
-    "time": "2026-12-22T09:00:00.000Z",
-    "timeStr": "2026-12-22T17:00",
+    "time": "2026-12-23T09:00:00.000Z",
+    "timeStr": "2026-12-23T17:00",
     "cloudHigh": 0,
-    "cloudMid": 48,
-    "cloudLow": 9,
-    "cloudTotal": 53,
-    "visibility": 22380,
-    "humidity": 76,
+    "cloudMid": 31,
+    "cloudLow": 0,
+    "cloudTotal": 31,
+    "visibility": 30240,
+    "humidity": 69,
     "precipProb": 0,
-    "temp": 19.4,
-    "weatherCode": 2
+    "temp": 23.5,
+    "weatherCode": 1
   }
 }
