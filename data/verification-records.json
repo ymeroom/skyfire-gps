@@ -1,5 +1,63 @@
 [
   {
+    "id": "rec-2026-12-23-sunset",
+    "date": "2026-12-23",
+    "session": "sunset",
+    "targetTime": "2026-12-23T09:11:29.982Z",
+    "source": "大稻埕碼頭（4K 官方即時影像）",
+    "prediction": {
+      "score": 71,
+      "rating": "壯麗火燒雲",
+      "color": "#FF6B00",
+      "highCloud": 0,
+      "midCloud": 31,
+      "lowCloud": 0,
+      "horizonClearance": 100,
+      "visibilityKm": 30.2,
+      "isSimulated": false,
+      "lockedAt": "2026-12-23T07:30:04.525Z"
+    },
+    "snapshotUrl": "data/snapshots/2026-12-23-sunset.jpg",
+    "capture": {
+      "width": 640,
+      "height": 360,
+      "fileName": "2026-12-23-sunset.jpg",
+      "sha256": "a4247ad431b82ea0f6ea002e34f1de765704263cf2849c10dc6beec21e11812f",
+      "capturedAt": "2026-12-23T09:45:03.946Z",
+      "offsetMinutes": 34,
+      "kind": "youtube-live-frame",
+      "fidelity": "exact",
+      "validated": true
+    },
+    "verification": {
+      "status": "verified_completed",
+      "groundTruthScore": 14,
+      "groundTruthBadge": "陰沉沉寂",
+      "groundTruthLevel": "OVERCAST",
+      "errorAbsolute": 57,
+      "verdict": "MISMATCH",
+      "verdictBadge": "⚠️ 出現偏差需校準",
+      "chromaticPurity": 30.4,
+      "skyCoveragePct": 0.3,
+      "nightGate": {
+        "applied": false,
+        "reason": "within twilight window",
+        "windowStart": "2026-12-23T08:37:29.507000+00:00",
+        "windowEnd": "2026-12-23T09:36:32.535000+00:00"
+      },
+      "rainGate": {
+        "applied": false,
+        "reason": "not raining",
+        "isRaining": false,
+        "precipitationMm": 0,
+        "weatherCode": 1
+      },
+      "verifiedAt": "2026-12-23T09:45:14.696Z",
+      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
+      "isSimulated": false
+    }
+  },
+  {
     "id": "rec-2026-12-23-sunrise",
     "date": "2026-12-23",
     "session": "sunrise",
@@ -5143,64 +5201,6 @@
         "weatherCode": 1
       },
       "verifiedAt": "2026-10-07T22:10:14.273Z",
-      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
-      "isSimulated": false
-    }
-  },
-  {
-    "id": "rec-2026-10-07-sunset",
-    "date": "2026-10-07",
-    "session": "sunset",
-    "targetTime": "2026-10-07T09:36:32.474Z",
-    "source": "大稻埕碼頭（4K 官方即時影像）",
-    "prediction": {
-      "score": 21,
-      "rating": "陰沉沉寂",
-      "color": "#5A6275",
-      "highCloud": 0,
-      "midCloud": 0,
-      "lowCloud": 48,
-      "horizonClearance": 40,
-      "visibilityKm": 28.2,
-      "isSimulated": false,
-      "lockedAt": "2026-10-07T07:30:05.369Z"
-    },
-    "snapshotUrl": "data/snapshots/2026-10-07-sunset.jpg",
-    "capture": {
-      "width": 640,
-      "height": 360,
-      "fileName": "2026-10-07-sunset.jpg",
-      "sha256": "ea0022e3e1af15aad030312377e1c88f84e11b9dda37222a3b1a074e1772974a",
-      "capturedAt": "2026-10-07T13:00:07.066Z",
-      "offsetMinutes": 204,
-      "kind": "youtube-live-frame",
-      "fidelity": "exact",
-      "validated": true
-    },
-    "verification": {
-      "status": "verified_completed",
-      "groundTruthScore": 15,
-      "groundTruthBadge": "陰沉沉寂",
-      "groundTruthLevel": "OVERCAST",
-      "errorAbsolute": 6,
-      "verdict": "EXACT_MATCH",
-      "verdictBadge": "🎯 極致精準 (誤差 ≤ 8分)",
-      "chromaticPurity": 33.1,
-      "skyCoveragePct": 0,
-      "nightGate": {
-        "applied": false,
-        "reason": "within twilight window",
-        "windowStart": "2026-10-07T09:06:07.407000+00:00",
-        "windowEnd": "2026-10-07T09:59:25.552000+00:00"
-      },
-      "rainGate": {
-        "applied": false,
-        "reason": "not raining",
-        "isRaining": false,
-        "precipitationMm": 0,
-        "weatherCode": 1
-      },
-      "verifiedAt": "2026-10-07T13:00:26.816Z",
       "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
       "isSimulated": false
     }
