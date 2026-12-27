@@ -22,9 +22,9 @@
       "kind": null,
       "fidelity": "none",
       "validated": false,
-      "capturedAt": "2026-12-27T09:45:04.375Z",
-      "offsetMinutes": 31,
-      "error": "DVR rewind of 31 min failed (segment sq=5094551 reclaimed by CDN); live-edge frame would not show the event"
+      "capturedAt": "2026-12-27T13:00:05.662Z",
+      "offsetMinutes": 226,
+      "error": "DVR rewind of 226 min failed (segment sq=5094552 reclaimed by CDN); live-edge frame would not show the event"
     },
     "verification": {
       "status": "capture_unavailable",
