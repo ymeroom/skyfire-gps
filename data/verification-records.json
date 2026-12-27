@@ -1,5 +1,39 @@
 [
   {
+    "id": "rec-2026-12-27-sunset",
+    "date": "2026-12-27",
+    "session": "sunset",
+    "targetTime": "2026-12-27T09:13:38.585Z",
+    "source": "大稻埕碼頭（4K 官方即時影像）",
+    "prediction": {
+      "score": 5,
+      "rating": "陰沉沉寂",
+      "color": "#5A6275",
+      "highCloud": 0,
+      "midCloud": 27,
+      "lowCloud": 93,
+      "horizonClearance": 0,
+      "visibilityKm": 30.2,
+      "isSimulated": false,
+      "lockedAt": "2026-12-27T07:30:10.154Z"
+    },
+    "snapshotUrl": null,
+    "capture": {
+      "kind": null,
+      "fidelity": "none",
+      "validated": false,
+      "capturedAt": "2026-12-27T09:45:04.375Z",
+      "offsetMinutes": 31,
+      "error": "DVR rewind of 31 min failed (segment sq=5094551 reclaimed by CDN); live-edge frame would not show the event"
+    },
+    "verification": {
+      "status": "capture_unavailable",
+      "groundTruthScore": null,
+      "errorAbsolute": null,
+      "isSimulated": false
+    }
+  },
+  {
     "id": "rec-2026-12-24-sunrise",
     "date": "2026-12-24",
     "session": "sunrise",
@@ -5138,63 +5172,6 @@
         "weatherCode": 0
       },
       "verifiedAt": "2026-10-09T01:00:14.705Z",
-      "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
-      "isSimulated": false
-    }
-  },
-  {
-    "id": "rec-2026-10-08-sunset",
-    "date": "2026-10-08",
-    "session": "sunset",
-    "targetTime": "2026-10-08T09:35:31.702Z",
-    "source": "大稻埕碼頭（4K 官方即時影像）",
-    "prediction": {
-      "score": 5,
-      "rating": "陰沉沉寂",
-      "color": "#5A6275",
-      "highCloud": 0,
-      "midCloud": 94,
-      "lowCloud": 91,
-      "horizonClearance": 0,
-      "visibilityKm": 31,
-      "isSimulated": false
-    },
-    "snapshotUrl": "data/snapshots/2026-10-08-sunset.jpg",
-    "capture": {
-      "width": 640,
-      "height": 360,
-      "fileName": "2026-10-08-sunset.jpg",
-      "sha256": "1b4722dd019bab4799972995c9b0e6271cc94f5ce7803f105369a7fe3b61d96b",
-      "capturedAt": "2026-10-08T13:00:13.094Z",
-      "offsetMinutes": 205,
-      "kind": "youtube-live-frame",
-      "fidelity": "exact",
-      "validated": true
-    },
-    "verification": {
-      "status": "verified_completed",
-      "groundTruthScore": 19,
-      "groundTruthBadge": "陰沉沉寂",
-      "groundTruthLevel": "OVERCAST",
-      "errorAbsolute": 14,
-      "verdict": "SLIGHT_DEVIATION",
-      "verdictBadge": "⚡ 輕微偏差 (誤差 ≤ 18分)",
-      "chromaticPurity": 39.7,
-      "skyCoveragePct": 0.3,
-      "nightGate": {
-        "applied": false,
-        "reason": "within twilight window",
-        "windowStart": "2026-10-08T09:05:04.868000+00:00",
-        "windowEnd": "2026-10-08T09:58:25.599000+00:00"
-      },
-      "rainGate": {
-        "applied": false,
-        "reason": "not raining",
-        "isRaining": false,
-        "precipitationMm": 0,
-        "weatherCode": 3
-      },
-      "verifiedAt": "2026-10-08T13:00:45.293Z",
       "engine": "Optical Chromatic Histogram Analysis (CIELAB/HSV)",
       "isSimulated": false
     }
